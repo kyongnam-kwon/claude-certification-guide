@@ -59,7 +59,7 @@ The scenario questions demand judgment that is hard to cram. This is deliberate:
 ## Common mistakes
 
 - Preparing as if it were a harder CCA-F. The Professional exam spends most of its questions above the code, at the architecture, evaluation, governance, and communication level.
-- Studying from material written before December 2026. It has 63 questions and the old weights: integration, evaluation, and governance have grown since, and stakeholder communication was cut in half ([details](../README.md#what-changed-in-december-2026)).
+- Studying from material written before December 2026. It has 63 questions and the old weights: integration, evaluation, and governance have grown since, and stakeholder communication was cut in half ([details](../en-README.md#what-changed-in-december-2026)).
 - Confusing zero data retention with data residency, or assuming every feature is available on every cloud platform.
 - Letting the credential lapse: renewal is free before the 12-month mark and a full-price proctored exam after it.
 - Booking a retake on impulse: every attempt costs the full fee, and the wait grows from 14 to 30 to 90 days after each failed attempt.

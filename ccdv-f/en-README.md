@@ -50,7 +50,7 @@ The blueprint spreads the weight: the largest domain is a fifth of the exam, and
 
 ## Common mistakes
 
-- Treating the small domains as optional. Claude Code, security, and evaluation together are over a quarter of the exam. Material written before December 2026 gives two of them 3% each ([what changed](../README.md#what-changed-in-december-2026)).
+- Treating the small domains as optional. Claude Code, security, and evaluation together are over a quarter of the exam. Material written before December 2026 gives two of them 3% each ([what changed](../en-README.md#what-changed-in-december-2026)).
 - Relying on habits from older models: temperature 0 for determinism, `budget_tokens` for thinking, prefill for JSON, and forced tool choice are all rejected by the newest models.
 - Knowing the API but not the economics: cache breakpoints placed by change cadence, batching, and effort come before any tier downgrade.
 - Letting the credential lapse: renewal is free before the 12-month mark and a full-price proctored exam after it.

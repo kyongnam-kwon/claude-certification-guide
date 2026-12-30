@@ -41,7 +41,7 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 ## Introduction
 
-CCA-F (Claude Certified Architect - Foundations) is Anthropic's certification for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. It launched on March 12, 2026 as the program's first exam and now sits inside a five-certification program (see the [repo root](../README.md) for the full comparison). Anthropic's current exam guide (version 1.2, December 2026) gives the exam code as **CCAR-F**; this guide keeps CCA-F, the name most candidates know it by.
+CCA-F (Claude Certified Architect - Foundations) is Anthropic's certification for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. It launched on March 12, 2026 as the program's first exam and now sits inside a five-certification program (see the [repo root](../en-README.md) for the full comparison). Anthropic's current exam guide (version 1.2, December 2026) gives the exam code as **CCAR-F**; this guide keeps CCA-F, the name most candidates know it by.
 
 Version 1.2 keeps the domains, weights, length and passing score of version 1.1. It lists every item as multiple choice, and it adds material to three tasks: enforced configuration in Claude Code (Section 5.4), limits, system prompt flags and `REVIEW.md` for pipeline runs (Section 5.8), and sliding windows and the context cost of tool definitions (Section 7.2).
 

@@ -60,7 +60,7 @@
 
 ## 흔한 실수
 
-- 작은 도메인을 선택 사항으로 취급하기. Claude Code, 보안, 평가를 합치면 시험의 4분의 1이 넘습니다. 2026년 12월 이전에 작성된 자료는 그중 두 도메인에 각각 3%만 배정합니다([변경 사항](../README.md#what-changed-in-december-2026)).
+- 작은 도메인을 선택 사항으로 취급하기. Claude Code, 보안, 평가를 합치면 시험의 4분의 1이 넘습니다. 2026년 12월 이전에 작성된 자료는 그중 두 도메인에 각각 3%만 배정합니다([변경 사항](../ko-README.md#what-changed-in-december-2026)).
 - 이전 모델 시절의 습관에 의존하기: 결정론을 위한 temperature 0, thinking을 위한 `budget_tokens`, JSON을 위한 prefill, 강제 tool choice는 모두 최신 모델에서 거부됩니다.
 - API는 알지만 비용 구조는 모르기: 변경 주기에 따라 배치한 cache breakpoint, batching, effort가 모델 등급 하향보다 먼저입니다.
 - 자격증 만료 방치하기: 12개월이 되기 전에는 갱신이 무료지만, 그 이후에는 정가의 감독 시험을 다시 치러야 합니다.

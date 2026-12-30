@@ -64,7 +64,7 @@ CCAO-F fits analysts, project managers, operations leads, consultants, and profe
 - Treating it as a features quiz. Output evaluation and governance together are 37% of the exam.
 - Assuming an incognito chat makes sensitive data safe to share. It controls what is kept, not what you disclosed.
 - Fixing a quality drop by rewriting instructions or upgrading the model, when stale knowledge or old memories changed.
-- Studying from material written before December 2026, which describes 60 questions and seven domains ([what changed](../README.md#what-changed-in-december-2026)).
+- Studying from material written before December 2026, which describes 60 questions and seven domains ([what changed](../en-README.md#what-changed-in-december-2026)).
 - Preparing on the developer platform. The exam covers claude.ai the product; API knowledge earns nothing here.
 - Letting the credential lapse: renewal is free before the 12-month mark and a full-price proctored exam after it.
 
