@@ -10,7 +10,7 @@ Anthropic의 최초 자격증(2026년 3월 12일 출시)이자, 프로덕션 수
 >
 > **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCA-F 전체 모의고사](https://preporato.com/certificates/claude-certified-architect)
 >
-> **다운로드:** [PDF](../downloads/cca-f-study-guide.pdf) · [EPUB](../downloads/cca-f-study-guide.epub), 연습 문제 포함
+> **다운로드:** [PDF](../downloads/cca-f-study-guide-ko.pdf) · [EPUB](../downloads/cca-f-study-guide-ko.epub), 연습 문제 포함
 >
 > **한눈에 보기:** 8개 챕터 · 코드 예제 18개 · 풀이 문제 12개 · 연습 문제 30개 · 약 12,800단어
 

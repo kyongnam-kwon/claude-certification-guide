@@ -6,7 +6,7 @@
 >
 > **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCAR-P 전체 모의고사](https://preporato.com/certificates/claude-certified-architect-professional)
 >
-> **다운로드:** [PDF](../downloads/ccar-p-study-guide.pdf) · [EPUB](../downloads/ccar-p-study-guide.epub), 연습 문제 포함
+> **다운로드:** [PDF](../downloads/ccar-p-study-guide-ko.pdf) · [EPUB](../downloads/ccar-p-study-guide-ko.epub), 연습 문제 포함
 >
 > **한눈에 보기:** 8개 챕터 · 코드 예제 7개 · 풀이 예제 문제 15개 · 연습 문제 30개 · 약 11,000단어
 

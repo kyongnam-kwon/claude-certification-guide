@@ -6,7 +6,7 @@
 >
 > **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCAO-F 전체 모의고사](https://preporato.com/certificates/claude-certified-associate-foundations)
 >
-> **다운로드:** [PDF](../downloads/ccao-f-study-guide.pdf) · [EPUB](../downloads/ccao-f-study-guide.epub) (연습 문제 포함, 영문)
+> **다운로드:** [PDF](../downloads/ccao-f-study-guide-ko.pdf) · [EPUB](../downloads/ccao-f-study-guide-ko.epub) (연습 문제 포함)
 >
 > **한눈에 보기:** 6개 장 · 텍스트 기반 풀이 시나리오(비기술 시험, 코드 없음) · 풀이 문제 12개 · 연습 문제 30개 · 약 8,100단어(영문 기준)
 

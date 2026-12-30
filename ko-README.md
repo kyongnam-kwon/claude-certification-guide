@@ -11,7 +11,7 @@ Anthropic Claude 자격증 5종 전체를 위한 무료 학습 가이드와 연�
 - **완전한 학습 가이드 5종** (영문 기준 약 52,600단어): 모든 시험 도메인별 장, 도메인별 노트, 풀이 문제, 함정 답안, 학습 계획, 시험 전 체크리스트
 - **연습 문제 150개**: 모든 선택지에 해설 포함, 시험당 30문항, 공식 비중에 맞춰 각 시험 도메인에 배분
 - **모의고사**: HTML 파일 하나([`docs/index.html`](./docs/index.html))로, 내려받아 아무 브라우저에서나 열어 자유롭게 또는 시간 제한으로 풀 수 있으며 도메인별 점수 제공 (영문)
-- 모든 가이드의 **PDF 및 EPUB 판**: 뒷부분에 연습 문제와 정답 수록 (영문)
+- 모든 가이드의 **PDF 및 EPUB 한국어판**: 연습 문제와 해설 포함 (영문판은 [English README](./en-README.md) 참고)
 
 *2026년 12월 업데이트: 다섯 가이드 모두 Anthropic의 최신 시험 가이드를 따릅니다. 여기에는 enforced configuration, 실행 제한, 컨텍스트에 관한 새 내용이 들어간 CCA-F 버전 1.2가 포함됩니다. Claude API, Claude Code, MCP, Claude 앱에 관한 사실은 최신 문서와 대조해 확인했으며, 연습 문제·PDF·EPUB도 이에 맞게 다시 만들었습니다. [변경 사항](#what-changed-in-december-2026)을 참고하세요.*
 
@@ -38,13 +38,13 @@ Anthropic Claude 자격증 5종 전체를 위한 무료 학습 가이드와 연�
 
 ## 시작하기
 
-| 시험 | 학습 가이드 | 연습 문제 | 다운로드 (영문) | 전체 모의고사가 있는 시험 페이지 |
+| 시험 | 학습 가이드 | 연습 문제 | 다운로드 | 전체 모의고사가 있는 시험 페이지 |
 |------|-------------|--------------------|----------|------------------------------------|
-| [**CCAO-F**](./ccao-f/ko-README.md) Associate - Foundations | [가이드](./ccao-f/ko-guide.md) | [30문항](./ccao-f/ko-practice-questions.md) | [PDF](./downloads/ccao-f-study-guide.pdf) · [EPUB](./downloads/ccao-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-associate-foundations) |
-| [**CCDV-F**](./ccdv-f/ko-README.md) Developer - Foundations | [가이드](./ccdv-f/ko-guide.md) | [30문항](./ccdv-f/ko-practice-questions.md) | [PDF](./downloads/ccdv-f-study-guide.pdf) · [EPUB](./downloads/ccdv-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-foundations) |
-| [**CCDV-P**](./ccdv-p/ko-README.md) Developer - Professional | [가이드](./ccdv-p/ko-guide.md) | [30문항](./ccdv-p/ko-practice-questions.md) | [PDF](./downloads/ccdv-p-study-guide.pdf) · [EPUB](./downloads/ccdv-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-professional) |
-| [**CCA-F**](ccar-f/ko-README.md) Architect - Foundations | [가이드](ccar-f/ko-guide.md) | [30문항](ccar-f/ko-practice-questions.md) | [PDF](./downloads/cca-f-study-guide.pdf) · [EPUB](./downloads/cca-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect) |
-| [**CCAR-P**](./ccar-p/ko-README.md) Architect - Professional | [가이드](./ccar-p/ko-guide.md) | [30문항](./ccar-p/ko-practice-questions.md) | [PDF](./downloads/ccar-p-study-guide.pdf) · [EPUB](./downloads/ccar-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect-professional) |
+| [**CCAO-F**](./ccao-f/ko-README.md) Associate - Foundations | [가이드](./ccao-f/ko-guide.md) | [30문항](./ccao-f/ko-practice-questions.md) | [PDF](./downloads/ccao-f-study-guide-ko.pdf) · [EPUB](./downloads/ccao-f-study-guide-ko.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-associate-foundations) |
+| [**CCDV-F**](./ccdv-f/ko-README.md) Developer - Foundations | [가이드](./ccdv-f/ko-guide.md) | [30문항](./ccdv-f/ko-practice-questions.md) | [PDF](./downloads/ccdv-f-study-guide-ko.pdf) · [EPUB](./downloads/ccdv-f-study-guide-ko.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-foundations) |
+| [**CCDV-P**](./ccdv-p/ko-README.md) Developer - Professional | [가이드](./ccdv-p/ko-guide.md) | [30문항](./ccdv-p/ko-practice-questions.md) | [PDF](./downloads/ccdv-p-study-guide-ko.pdf) · [EPUB](./downloads/ccdv-p-study-guide-ko.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-professional) |
+| [**CCA-F**](ccar-f/ko-README.md) Architect - Foundations | [가이드](ccar-f/ko-guide.md) | [30문항](ccar-f/ko-practice-questions.md) | [PDF](./downloads/cca-f-study-guide-ko.pdf) · [EPUB](./downloads/cca-f-study-guide-ko.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect) |
+| [**CCAR-P**](./ccar-p/ko-README.md) Architect - Professional | [가이드](./ccar-p/ko-guide.md) | [30문항](./ccar-p/ko-practice-questions.md) | [PDF](./downloads/ccar-p-study-guide-ko.pdf) · [EPUB](./downloads/ccar-p-study-guide-ko.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect-professional) |
 
 마지막 열은 이 저장소를 관리하는 Preporato의 각 시험 페이지로 연결됩니다. 무료 샘플 문제와, 시험 형식 그대로의 실제 시간 제한 전체 모의고사(유료)가 있습니다.
 
@@ -162,10 +162,10 @@ flowchart TD
 
 저장소의 나머지 구성:
 
-- [`downloads/`](./downloads/): 모든 가이드의 PDF 및 EPUB 판, 뒷부분에 연습 문제와 정답표 수록 (영문)
+- [`downloads/`](./downloads/): 모든 가이드의 PDF 및 EPUB 판, 뒷부분에 연습 문제와 정답표 수록, 한국어판은 파일명 끝에 `-ko`
 - [`practice/`](./practice/): JSON 형식의 문제 은행, 연습 문제 페이지와 모의고사의 단일 원본
 - [`docs/`](./docs/): 모의고사, 독립 실행형 HTML 파일 하나; 내려받아 아무 브라우저에서나 열 수 있으며 오프라인도 가능
-- [`scripts/`](./scripts/): 연습 문제 페이지, 모의고사, 다운로드 파일의 빌드 스크립트와 배너 원본
+- [`scripts/`](./scripts/): 연습 문제 페이지, 모의고사, 다운로드 파일의 빌드 스크립트(한국어판은 `build_books_ko.py`)와 배너 원본
 - [`PASSED.md`](./PASSED.md): 이 저장소의 도움으로 합격한 사람들
 
 <a id="free-resources"></a>

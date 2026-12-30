@@ -6,7 +6,7 @@
 >
 > **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCDV-P 전체 모의고사](https://preporato.com/certificates/claude-certified-developer-professional)
 >
-> **다운로드:** [PDF](../downloads/ccdv-p-study-guide.pdf) · [EPUB](../downloads/ccdv-p-study-guide.epub), 연습 문제 포함
+> **다운로드:** [PDF](../downloads/ccdv-p-study-guide-ko.pdf) · [EPUB](../downloads/ccdv-p-study-guide-ko.epub), 연습 문제 포함
 >
 > **한눈에 보기:** 8개 장 · 풀이 예제 12개 · 연습 문제 30개 · 약 9,600 단어
 

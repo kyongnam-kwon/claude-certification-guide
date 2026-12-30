@@ -8,7 +8,7 @@
 >
 > **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCDV-F 전체 모의고사](https://preporato.com/certificates/claude-certified-developer-foundations)
 >
-> **다운로드:** [PDF](../downloads/ccdv-f-study-guide.pdf) · [EPUB](../downloads/ccdv-f-study-guide.epub), 연습 문제 포함
+> **다운로드:** [PDF](../downloads/ccdv-f-study-guide-ko.pdf) · [EPUB](../downloads/ccdv-f-study-guide-ko.epub), 연습 문제 포함
 >
 > **한눈에 보기:** 8개 챕터 · 코드 예제 12개 · 풀이 문제 15개 · 연습 문제 30개 · 약 11,100단어
 
