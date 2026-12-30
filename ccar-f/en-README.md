@@ -1,14 +1,14 @@
-# CCA-F: Claude Certified Architect - Foundations
+# CCAR-F: Claude Certified Architect - Foundations
 
-The original Anthropic certification (launched March 12, 2026) and the credential for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. Anthropic's current exam guide (version 1.2, December 2026) gives its exam code as **CCAR-F**; most candidates still know it as CCA-F.
+The original Anthropic certification (launched March 12, 2026) and the credential for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. Anthropic's current exam guide (version 1.2, December 2026) gives its exam code as **CCAR-F**; older material calls it CCA-F.
 
-Where [CCDV-F](../ccdv-f/en-README.md) certifies platform mechanics, CCA-F certifies the assembly of those mechanics into working systems.
+Where [CCDV-F](../ccdv-f/en-README.md) certifies platform mechanics, CCAR-F certifies the assembly of those mechanics into working systems.
 
-> **[📖 The Complete CCA-F Study Guide](./en-guide.md)**: the full preparation guide with 8 technology chapters, per-domain exam notes, worked questions, anti-patterns, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCAR-F Study Guide](./en-guide.md)**: the full preparation guide with 8 technology chapters, per-domain exam notes, worked questions, anti-patterns, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCA-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCAR-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect)
 >
-> **Download:** [PDF](../downloads/cca-f-study-guide.pdf) · [EPUB](../downloads/cca-f-study-guide.epub), with the practice questions included
+> **Download:** [PDF](../downloads/ccar-f-study-guide.pdf) · [EPUB](../downloads/ccar-f-study-guide.epub), with the practice questions included
 >
 > **At a glance:** 8 chapters · 18 code examples · 12 worked questions · 30 practice questions · ~12,800 words
 
@@ -48,7 +48,7 @@ Where [CCDV-F](../ccdv-f/en-README.md) certifies platform mechanics, CCA-F certi
 
 Two things stand out in this blueprint:
 
-- **The 20% Claude Code weight makes CCA-F one of the most Claude-Code-intensive exams in the program.** Expect working fluency with the configuration hierarchy, subagents, hooks, and Skills, well beyond "I have used it once".
+- **The 20% Claude Code weight makes CCAR-F one of the most Claude-Code-intensive exams in the program.** Expect working fluency with the configuration hierarchy, subagents, hooks, and Skills, well beyond "I have used it once".
 - **Agentic architecture is the center of gravity.** Systems where the model plans and executes multi-step work using tools, and the orchestration of multiple agents, carry more than a quarter of the exam.
 
 ## The scenario format
@@ -78,12 +78,12 @@ You can't choose your scenarios, so prepare for all six. Practicing only with is
 - [Claude Developer Platform docs](https://platform.claude.com/docs) and [Claude Code docs](https://code.claude.com/docs)
 
 **Free articles:**
-- [CCA-F complete guide](https://preporato.com/blog/claude-certified-architect-complete-guide-2026)
+- [CCAR-F complete guide](https://preporato.com/blog/claude-certified-architect-complete-guide-2026)
 - [30-day study plan](https://preporato.com/blog/cca-f-study-plan-30-day-preparation)
-- [CCA-F vs CCAR-P: which to take](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
+- [CCAR-F vs CCAR-P: which to take](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
 
 **Practice:**
 - [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
-- [The CCA-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
+- [The CCAR-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
 - (Paid) [Six full-length scenario-format practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect) built on the exact domain weights
 - (Paid) [12 hands-on projects](https://preporato.com/certificates/claude-certified-architect): build-and-submit work (agentic loops, hub-and-spoke systems, MCP servers, extraction pipelines) graded automatically against a rubric

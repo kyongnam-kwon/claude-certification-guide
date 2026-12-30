@@ -16,7 +16,7 @@ body:
         - CCAO-F (Associate - Foundations)
         - CCDV-F (Developer - Foundations)
         - CCDV-P (Developer - Professional)
-        - CCA-F / CCAR-F (Architect - Foundations)
+        - CCAR-F (Architect - Foundations, formerly CCA-F)
         - CCAR-P (Architect - Professional)
         - All exams / root README
     validations:
@@ -26,7 +26,7 @@ body:
     attributes:
       label: Where is it?
       description: File and section, or the practice question number.
-      placeholder: "cca-f/guide.md, Chapter 5.4 Hooks"
+      placeholder: "ccar-f/guide.md, Chapter 5.4 Hooks"
     validations:
       required: true
   - type: textarea

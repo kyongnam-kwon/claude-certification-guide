@@ -18,7 +18,6 @@ from build_books import build, run, HERE, OUT, PANDOC, CHROME
 ROOT = build.ROOT
 KO_REPO = "https://github.com/kyongnam-kwon/claude-certification-guide"
 EDITION = "2026년 12월판"
-FOLDER = {"cca-f": "ccar-f"}  # bank name -> folder name
 KO_FONT = '"Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", '
 
 
@@ -123,7 +122,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         for exam in build.EXAMS:
-            folder = FOLDER.get(exam, exam)
+            folder = exam
             bank = build.load_bank(exam)
             guide = (ROOT / folder / "ko-guide.md").read_text(encoding="utf-8")
             body = absolute_links(guide.rstrip() + "\n\n" + practice(folder), folder)

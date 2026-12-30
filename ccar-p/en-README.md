@@ -24,7 +24,7 @@ The architect's Professional-level credential. CCAR-P certifies the person accou
 | Who can register | People who work at Claude Partner Network organizations, with a company email; you pay at Pearson's checkout |
 | Validity | 12 months, free renewal assessment before expiration |
 | Exam guide | Version 1.1, effective December 7, 2026 |
-| Prerequisites | None formally; CCA-F is optional, and most candidates benefit from the Foundations vocabulary first |
+| Prerequisites | None formally; CCAR-F is optional, and most candidates benefit from the Foundations vocabulary first |
 | Recommended experience | 3+ years systems architecture or platform engineering, 6+ months delivering production Claude or LLM solutions |
 | Partner tier | Counts toward Claude Partner Network tier eligibility |
 
@@ -58,7 +58,7 @@ The scenario questions demand judgment that is hard to cram. This is deliberate:
 
 ## Common mistakes
 
-- Preparing as if it were a harder CCA-F. The Professional exam spends most of its questions above the code, at the architecture, evaluation, governance, and communication level.
+- Preparing as if it were a harder CCAR-F. The Professional exam spends most of its questions above the code, at the architecture, evaluation, governance, and communication level.
 - Studying from material written before December 2026. It has 63 questions and the old weights: integration, evaluation, and governance have grown since, and stakeholder communication was cut in half ([details](../en-README.md#what-changed-in-december-2026)).
 - Confusing zero data retention with data residency, or assuming every feature is available on every cloud platform.
 - Letting the credential lapse: renewal is free before the 12-month mark and a full-price proctored exam after it.
@@ -74,7 +74,7 @@ The scenario questions demand judgment that is hard to cram. This is deliberate:
 - [What changed in December 2026](https://preporato.com/blog/ccar-p-exam-changes-december-2026)
 - [CCAR-P complete guide](https://preporato.com/blog/claude-certified-architect-professional-complete-guide-2026)
 - [6-week study plan](https://preporato.com/blog/ccar-p-study-plan-6-week-preparation-2026)
-- [CCA-F vs CCAR-P: which to take](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
+- [CCAR-F vs CCAR-P: which to take](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
 - [Developer - Professional vs Architect - Professional](https://preporato.com/blog/claude-developer-professional-vs-architect-professional-2026)
 
 **Practice:**

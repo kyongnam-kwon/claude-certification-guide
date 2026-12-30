@@ -77,7 +77,7 @@
 - [2026년 12월 변경 사항](https://preporato.com/blog/ccdv-f-exam-changes-december-2026)
 - [CCDV-F 완전 가이드](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026)
 - [4주 학습 계획](https://preporato.com/blog/ccdv-f-study-plan-4-week-preparation-2026)
-- [CCDV-F vs CCA-F: 무엇을 응시할까](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026)
+- [CCDV-F vs CCAR-F: 무엇을 응시할까](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026)
 
 **연습:**
 - 이 저장소의 [해설이 포함된 연습 문제 30개](./ko-practice-questions.md) (무료)

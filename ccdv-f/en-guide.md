@@ -36,7 +36,7 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 CCDV-F (Claude Certified Developer - Foundations) is the developer credential in Anthropic's program. It validates that an engineer can build real applications on the Claude platform: choosing between a workflow and an agent, calling the Messages API correctly, wiring in tools and MCP, controlling cost, grounding answers in documents, and shipping systems that are secure, tested, and debuggable.
 
-The blueprint is broad. No domain is above 20%, and items are written as engineering judgments: read a trace, an error body, a request, or usage data, then pick the change that fixes the cause. Where [CCA-F](../ccar-f/en-README.md) certifies assembling production systems and [CCAR-P](../ccar-p/en-README.md) certifies owning solutions, CCDV-F certifies platform depth. Its sibling [CCDV-P](../ccdv-p/en-README.md) takes the same platform into production operations at scale.
+The blueprint is broad. No domain is above 20%, and items are written as engineering judgments: read a trace, an error body, a request, or usage data, then pick the change that fixes the cause. Where [CCAR-F](../ccar-f/en-README.md) certifies assembling production systems and [CCAR-P](../ccar-p/en-README.md) certifies owning solutions, CCDV-F certifies platform depth. Its sibling [CCDV-P](../ccdv-p/en-README.md) takes the same platform into production operations at scale.
 
 **Who should take it:** engineers with 1-5 years of software experience plus 6+ months of hands-on Claude or LLM work, fluent in Python or TypeScript, REST APIs, and the command line. These are recommendations rather than enforced prerequisites.
 
@@ -960,7 +960,7 @@ Expanded version: [4-week CCDV-F study plan](https://preporato.com/blog/ccdv-f-s
   - [Claude Code 101](https://academy.claude.com/courses/claude-code-101): the Claude Code domain
 
 **Free articles (preporato.com):**
-- [What changed in December 2026](https://preporato.com/blog/ccdv-f-exam-changes-december-2026) · [CCDV-F complete guide](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/ccdv-f-exam-domains-complete-breakdown-2026) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-ccdv-f-first-attempt-2026) · [CCDV-F vs CCA-F](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026) · [CCDV-F vs Developer - Professional](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
+- [What changed in December 2026](https://preporato.com/blog/ccdv-f-exam-changes-december-2026) · [CCDV-F complete guide](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/ccdv-f-exam-domains-complete-breakdown-2026) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-ccdv-f-first-attempt-2026) · [CCDV-F vs CCAR-F](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026) · [CCDV-F vs Developer - Professional](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
 
 **Practice:**
 - [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)

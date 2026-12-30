@@ -17,14 +17,18 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXAMS = ["ccao-f", "ccdv-f", "ccdv-p", "cca-f", "ccar-p"]
+EXAMS = ["ccao-f", "ccdv-f", "ccdv-p", "ccar-f", "ccar-p"]
 LETTERS = "ABCDE"
 REPO = "https://github.com/preporato/claude-certification-guide"
-FOLDERS = {"cca-f": "ccar-f"}  # exam (bank and download name) -> its folder in this repo
+
+
+FILES_REPO = "https://github.com/kyongnam-kwon/claude-certification-guide"  # this fork, where the en-/ko- files live
 
 
 def folder(exam):
-    return ROOT / FOLDERS.get(exam, exam)
+    return ROOT / exam
+
+
 WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
 
 
@@ -80,7 +84,7 @@ def arrange(bank):
 
 
 def guide_url(exam, anchor=""):
-    return f"{REPO}/blob/main/{exam}/guide.md" + (f"#{anchor}" if anchor else "")
+    return f"{FILES_REPO}/blob/main/{exam}/en-guide.md" + (f"#{anchor}" if anchor else "")
 
 
 def md(text):

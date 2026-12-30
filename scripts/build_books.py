@@ -20,7 +20,7 @@ import build  # noqa: E402  (the practice-page builder: banks, option order, lin
 
 ROOT = build.ROOT
 REPO = build.REPO
-FILES_REPO = "https://github.com/kyongnam-kwon/claude-certification-guide"  # where the en- files live
+FILES_REPO = build.FILES_REPO
 PANDOC = os.environ.get("PANDOC", "pandoc")
 CHROME = os.environ.get("CHROME", "chromium")
 EDITION = "December 2026 edition"
@@ -42,7 +42,7 @@ def absolute_links(text, exam):
             return f"[{label}](#practice-questions)"
         if target.startswith("./en-guide.md#"):
             return f"[{label}]({target[len('./en-guide.md'):]})"
-        path = os.path.normpath(os.path.join(build.FOLDERS.get(exam, exam), target.split("#")[0])).replace("\\", "/")
+        path = os.path.normpath(os.path.join(exam, target.split("#")[0])).replace("\\", "/")
         anchor = "#" + target.split("#", 1)[1] if "#" in target else ""
         kind = "tree" if target.endswith("/") or "." not in os.path.basename(path) else "blob"
         return f"[{label}]({FILES_REPO}/{kind}/main/{path}{anchor})"

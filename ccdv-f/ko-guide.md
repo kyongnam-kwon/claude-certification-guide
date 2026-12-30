@@ -42,7 +42,7 @@ Anthropic 개발자 자격증을 위한 종합 준비 가이드입니다. Part I
 
 CCDV-F(Claude Certified Developer - Foundations)는 Anthropic 프로그램의 개발자 자격증입니다. 엔지니어가 Claude 플랫폼 위에서 실제 애플리케이션을 구축할 수 있는지를 검증합니다. 워크플로와 에이전트 중 무엇을 선택할지, Messages API를 올바르게 호출하는 법, 도구와 MCP를 연결하는 법, 비용을 통제하는 법, 문서에 근거해 답변을 grounding하는 법, 그리고 안전하고 테스트되었으며 디버깅 가능한 시스템을 출시하는 법이 포함됩니다.
 
-출제 범위는 넓습니다. 20%를 넘는 도메인은 없으며, 문항은 엔지니어링 판단 형태로 작성됩니다. 트레이스, 에러 본문, 요청, 사용량 데이터를 읽은 뒤 원인을 해결하는 변경을 고르는 식입니다. [CCA-F](../ccar-f/ko-README.md)가 프로덕션 시스템 조립을, [CCAR-P](../ccar-p/ko-README.md)가 솔루션 책임을 인증한다면, CCDV-F는 플랫폼에 대한 깊이를 인증합니다. 자매 자격증인 [CCDV-P](../ccdv-p/ko-README.md)는 같은 플랫폼을 대규모 프로덕션 운영으로 확장합니다.
+출제 범위는 넓습니다. 20%를 넘는 도메인은 없으며, 문항은 엔지니어링 판단 형태로 작성됩니다. 트레이스, 에러 본문, 요청, 사용량 데이터를 읽은 뒤 원인을 해결하는 변경을 고르는 식입니다. [CCAR-F](../ccar-f/ko-README.md)가 프로덕션 시스템 조립을, [CCAR-P](../ccar-p/ko-README.md)가 솔루션 책임을 인증한다면, CCDV-F는 플랫폼에 대한 깊이를 인증합니다. 자매 자격증인 [CCDV-P](../ccdv-p/ko-README.md)는 같은 플랫폼을 대규모 프로덕션 운영으로 확장합니다.
 
 **응시 대상:** 1~5년의 소프트웨어 경력과 6개월 이상의 Claude 또는 LLM 실무 경험을 갖추고, Python 또는 TypeScript, REST API, 커맨드 라인에 능숙한 엔지니어. 이는 권장 사항이며 강제되는 선수 조건은 아닙니다.
 
@@ -1080,7 +1080,7 @@ client.messages.create(
   - [Claude Code 101](https://academy.claude.com/courses/claude-code-101): Claude Code 도메인
 
 **무료 아티클 (preporato.com):**
-- [2026년 12월 변경 사항](https://preporato.com/blog/ccdv-f-exam-changes-december-2026) · [CCDV-F 완벽 가이드](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026) · [치트 시트](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) · [도메인 분석](https://preporato.com/blog/ccdv-f-exam-domains-complete-breakdown-2026) · [첫 시도에 합격하는 법](https://preporato.com/blog/how-to-pass-ccdv-f-first-attempt-2026) · [CCDV-F vs CCA-F](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026) · [CCDV-F vs Developer - Professional](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
+- [2026년 12월 변경 사항](https://preporato.com/blog/ccdv-f-exam-changes-december-2026) · [CCDV-F 완벽 가이드](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026) · [치트 시트](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) · [도메인 분석](https://preporato.com/blog/ccdv-f-exam-domains-complete-breakdown-2026) · [첫 시도에 합격하는 법](https://preporato.com/blog/how-to-pass-ccdv-f-first-attempt-2026) · [CCDV-F vs CCAR-F](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026) · [CCDV-F vs Developer - Professional](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
 
 **연습:**
 - 이 저장소의 [해설이 포함된 연습 문제 30개](./ko-practice-questions.md) (무료)

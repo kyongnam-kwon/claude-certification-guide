@@ -22,7 +22,7 @@ body:
         - CCAO-F (Associate - Foundations)
         - CCDV-F (Developer - Foundations)
         - CCDV-P (Developer - Professional)
-        - CCA-F / CCAR-F (Architect - Foundations)
+        - CCAR-F (Architect - Foundations, formerly CCA-F)
         - CCAR-P (Architect - Professional)
     validations:
       required: true

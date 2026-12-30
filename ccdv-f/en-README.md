@@ -65,7 +65,7 @@ The blueprint spreads the weight: the largest domain is a fifth of the exam, and
 - [What changed in December 2026](https://preporato.com/blog/ccdv-f-exam-changes-december-2026)
 - [CCDV-F complete guide](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026)
 - [4-week study plan](https://preporato.com/blog/ccdv-f-study-plan-4-week-preparation-2026)
-- [CCDV-F vs CCA-F: which to take](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026)
+- [CCDV-F vs CCAR-F: which to take](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026)
 
 **Practice:**
 - [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)

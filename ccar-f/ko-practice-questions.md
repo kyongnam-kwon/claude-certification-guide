@@ -1,14 +1,14 @@
-<a id="cca-f-practice-questions"></a>
+<a id="ccar-f-practice-questions"></a>
 
-# CCA-F 연습 문제
+# CCAR-F 연습 문제
 
-**Claude Certified Architect - Foundations**(CCA-F)를 위한 연습 문제 30개입니다. 이 저장소를 위해 작성했으며, 시험의 5개 도메인에 공식 비중에 따라 분배했습니다. 실제 시험과 마찬가지로 각 문제의 정답은 하나입니다.
+**Claude Certified Architect - Foundations**(CCAR-F)를 위한 연습 문제 30개입니다. 이 저장소를 위해 작성했으며, 시험의 5개 도메인에 공식 비중에 따라 분배했습니다. 실제 시험과 마찬가지로 각 문제의 정답은 하나입니다.
 
 처음 8개 문제는 이 저장소를 위해 작성한 두 개의 연습 시나리오로 묶여 있어, 실제 시험이 문제를 묶는 방식을 따릅니다. 실제 시험은 공식 가이드의 6개 시나리오 중 4개를 무작위로 선택해 출제합니다.
 
 해설을 열기 전에 먼저 답을 고르세요.
 
-**시간을 재며 풀어 보고 싶다면?** [Preporato의 CCA-F 페이지](https://preporato.com/certificates/claude-certified-architect)에서 무료 샘플 문제와 시험 형식의 실전 길이 시간제 모의고사를 제공하며, 도메인별 점수도 확인할 수 있습니다.
+**시간을 재며 풀어 보고 싶다면?** [Preporato의 CCAR-F 페이지](https://preporato.com/certificates/claude-certified-architect)에서 무료 샘플 문제와 시험 형식의 실전 길이 시간제 모의고사를 제공하며, 도메인별 점수도 확인할 수 있습니다.
 
 | 도메인 | 시험 비중 | 이 문서의 문제 수 |
 |---|---|---|
@@ -655,13 +655,13 @@ if response.stop_reason == "tool_use":
 
 ## 다음 단계
 
-- **도메인별로 복습하세요.** 틀린 문제가 특정 도메인에 몰려 있다면 [CCA-F 학습 가이드](./ko-guide.md) Part II의 해당 도메인을 다시 읽으세요.
+- **도메인별로 복습하세요.** 틀린 문제가 특정 도메인에 몰려 있다면 [CCAR-F 학습 가이드](./ko-guide.md) Part II의 해당 도메인을 다시 읽으세요.
   - [Agentic Architecture & Orchestration](./ko-guide.md#domain-1-agentic-architecture--orchestration-27)
   - [Tool Design & MCP Integration](./ko-guide.md#domain-2-tool-design--mcp-integration-18)
   - [Claude Code Configuration & Workflows](./ko-guide.md#domain-3-claude-code-configuration--workflows-20)
   - [Prompt Engineering & Structured Output](./ko-guide.md#domain-4-prompt-engineering--structured-output-20)
   - [Context Management & Reliability](./ko-guide.md#domain-5-context-management--reliability-15)
-- **실전 길이로 연습하세요.** [Preporato의 CCA-F 페이지](https://preporato.com/certificates/claude-certified-architect)에서 무료 샘플 문제와 시험 형식의 실전 길이 시간제 모의고사(유료)를 제공하며, 도메인별 점수도 확인할 수 있습니다.
+- **실전 길이로 연습하세요.** [Preporato의 CCAR-F 페이지](https://preporato.com/certificates/claude-certified-architect)에서 무료 샘플 문제와 시험 형식의 실전 길이 시간제 모의고사(유료)를 제공하며, 도메인별 점수도 확인할 수 있습니다.
 
 문제에서 오류를 발견하셨나요? [이슈를 등록](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml)해 주시면 수정하겠습니다.
 

@@ -1,16 +1,16 @@
-<a id="cca-f-claude-certified-architect---foundations"></a>
+<a id="ccar-f-claude-certified-architect---foundations"></a>
 
-# CCA-F: Claude Certified Architect - Foundations
+# CCAR-F: Claude Certified Architect - Foundations
 
-Anthropic의 최초 자격증(2026년 3월 12일 출시)이자, 프로덕션 수준의 Claude 시스템을 처음부터 끝까지 구축하는 사람들을 위한 자격증입니다. 다루는 범위는 agentic 아키텍처, multi-agent orchestration, 신뢰성을 위한 prompt 및 context engineering, 그리고 에이전트가 의존하는 도구와 MCP 서버입니다. Anthropic의 최신 시험 가이드(버전 1.2, 2026년 12월)는 시험 코드를 **CCAR-F**로 표기하지만, 대부분의 응시자는 여전히 CCA-F로 알고 있습니다.
+Anthropic의 최초 자격증(2026년 3월 12일 출시)이자, 프로덕션 수준의 Claude 시스템을 처음부터 끝까지 구축하는 사람들을 위한 자격증입니다. 다루는 범위는 agentic 아키텍처, multi-agent orchestration, 신뢰성을 위한 prompt 및 context engineering, 그리고 에이전트가 의존하는 도구와 MCP 서버입니다. Anthropic의 최신 시험 가이드(버전 1.2, 2026년 12월)는 시험 코드를 **CCAR-F**로 표기하지만, 예전 자료에서는 CCA-F로 부릅니다.
 
-[CCDV-F](../ccdv-f/ko-README.md)가 플랫폼의 작동 방식을 인증한다면, CCA-F는 그 작동 방식들을 조합해 실제로 동작하는 시스템을 만드는 능력을 인증합니다.
+[CCDV-F](../ccdv-f/ko-README.md)가 플랫폼의 작동 방식을 인증한다면, CCAR-F는 그 작동 방식들을 조합해 실제로 동작하는 시스템을 만드는 능력을 인증합니다.
 
-> **[📖 CCA-F 완벽 학습 가이드](./ko-guide.md)**: 8개의 기술 챕터, 도메인별 시험 노트, 풀이가 포함된 문제, 안티패턴, 시험 당일 전략을 담은 전체 준비 가이드입니다. 이 페이지는 요약이며, 실제 학습 자료는 가이드입니다.
+> **[📖 CCAR-F 완벽 학습 가이드](./ko-guide.md)**: 8개의 기술 챕터, 도메인별 시험 노트, 풀이가 포함된 문제, 안티패턴, 시험 당일 전략을 담은 전체 준비 가이드입니다. 이 페이지는 요약이며, 실제 학습 자료는 가이드입니다.
 >
-> **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCA-F 전체 모의고사](https://preporato.com/certificates/claude-certified-architect)
+> **연습:** [연습 문제 30개](./ko-practice-questions.md) · [Preporato의 CCAR-F 전체 모의고사](https://preporato.com/certificates/claude-certified-architect)
 >
-> **다운로드:** [PDF](../downloads/cca-f-study-guide-ko.pdf) · [EPUB](../downloads/cca-f-study-guide-ko.epub), 연습 문제 포함
+> **다운로드:** [PDF](../downloads/ccar-f-study-guide-ko.pdf) · [EPUB](../downloads/ccar-f-study-guide-ko.epub), 연습 문제 포함
 >
 > **한눈에 보기:** 8개 챕터 · 코드 예제 18개 · 풀이 문제 12개 · 연습 문제 30개 · 약 12,800단어
 
@@ -54,7 +54,7 @@ Anthropic의 최초 자격증(2026년 3월 12일 출시)이자, 프로덕션 수
 
 이 블루프린트에서 두드러지는 점은 두 가지입니다.
 
-- **Claude Code 비중 20%로 인해 CCA-F는 프로그램 전체에서 Claude Code 비중이 가장 높은 시험 중 하나입니다.** 설정 계층 구조, subagents, hooks, Skills를 "한 번 써 봤다" 수준을 훨씬 넘어 실무에서 능숙하게 다룰 수 있어야 합니다.
+- **Claude Code 비중 20%로 인해 CCAR-F는 프로그램 전체에서 Claude Code 비중이 가장 높은 시험 중 하나입니다.** 설정 계층 구조, subagents, hooks, Skills를 "한 번 써 봤다" 수준을 훨씬 넘어 실무에서 능숙하게 다룰 수 있어야 합니다.
 - **Agentic 아키텍처가 무게중심입니다.** 모델이 도구를 사용해 여러 단계의 작업을 계획하고 실행하는 시스템, 그리고 여러 에이전트의 orchestration이 시험의 4분의 1 이상을 차지합니다.
 
 <a id="the-scenario-format"></a>
@@ -92,12 +92,12 @@ Anthropic의 최초 자격증(2026년 3월 12일 출시)이자, 프로덕션 수
 - [Claude Developer Platform 문서](https://platform.claude.com/docs) 및 [Claude Code 문서](https://code.claude.com/docs)
 
 **무료 아티클:**
-- [CCA-F 완벽 가이드](https://preporato.com/blog/claude-certified-architect-complete-guide-2026)
+- [CCAR-F 완벽 가이드](https://preporato.com/blog/claude-certified-architect-complete-guide-2026)
 - [30일 학습 계획](https://preporato.com/blog/cca-f-study-plan-30-day-preparation)
-- [CCA-F vs CCAR-P: 무엇을 응시할까](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
+- [CCAR-F vs CCAR-P: 무엇을 응시할까](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
 
 **연습:**
 - 이 저장소의 [해설이 포함된 연습 문제 30개](./ko-practice-questions.md) (무료)
-- [Preporato의 CCA-F 페이지](https://preporato.com/certificates/claude-certified-architect): 무료 샘플 문제로 시작한 뒤 아래의 전체 모의고사로
+- [Preporato의 CCAR-F 페이지](https://preporato.com/certificates/claude-certified-architect): 무료 샘플 문제로 시작한 뒤 아래의 전체 모의고사로
 - (유료) 정확한 도메인 비중에 맞춰 구성된 [시나리오 형식의 실전 길이 모의고사 6회분과 500장 플래시카드 덱](https://preporato.com/certificates/claude-certified-architect)
 - (유료) [12개의 실습 프로젝트](https://preporato.com/certificates/claude-certified-architect): 직접 만들어 제출하는 과제(agentic loop, hub-and-spoke 시스템, MCP 서버, 추출 파이프라인)를 루브릭에 따라 자동 채점

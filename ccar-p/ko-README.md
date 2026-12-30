@@ -28,7 +28,7 @@
 | 응시 자격 | Claude Partner Network 소속 조직 재직자(회사 이메일 필요); 결제는 Pearson 결제 페이지에서 진행 |
 | 유효 기간 | 12개월, 만료 전 무료 갱신 평가 |
 | 시험 가이드 | 버전 1.1, 2026년 12월 7일부터 적용 |
-| 사전 요건 | 공식 요건 없음; CCA-F는 선택 사항이며, 대부분의 응시자는 Foundations 용어를 먼저 익히는 것이 유리함 |
+| 사전 요건 | 공식 요건 없음; CCAR-F는 선택 사항이며, 대부분의 응시자는 Foundations 용어를 먼저 익히는 것이 유리함 |
 | 권장 경력 | 시스템 아키텍처 또는 플랫폼 엔지니어링 3년 이상, 프로덕션 Claude 또는 LLM 솔루션 제공 경험 6개월 이상 |
 | 파트너 티어 | Claude Partner Network 티어 자격 요건에 반영됨 |
 
@@ -70,7 +70,7 @@
 
 ## 흔한 실수
 
-- 더 어려운 CCA-F처럼 준비하는 것. Professional 시험은 대부분의 문항을 코드보다 위 수준, 즉 아키텍처, 평가, 거버넌스, 커뮤니케이션 수준에서 출제합니다.
+- 더 어려운 CCAR-F처럼 준비하는 것. Professional 시험은 대부분의 문항을 코드보다 위 수준, 즉 아키텍처, 평가, 거버넌스, 커뮤니케이션 수준에서 출제합니다.
 - 2026년 12월 이전에 작성된 자료로 공부하는 것. 그런 자료는 63문항과 이전 비중을 기준으로 합니다. 이후 통합, 평가, 거버넌스의 비중이 커졌고, 이해관계자 커뮤니케이션은 절반으로 줄었습니다([자세히](../ko-README.md#what-changed-in-december-2026)).
 - zero data retention을 data residency와 혼동하거나, 모든 기능이 모든 클라우드 플랫폼에서 제공된다고 가정하는 것.
 - 자격증을 만료시키는 것: 12개월이 되기 전에는 갱신이 무료지만, 이후에는 정가의 감독 시험을 다시 치러야 합니다.
@@ -88,7 +88,7 @@
 - [2026년 12월 변경 사항](https://preporato.com/blog/ccar-p-exam-changes-december-2026)
 - [CCAR-P 완벽 가이드](https://preporato.com/blog/claude-certified-architect-professional-complete-guide-2026)
 - [6주 학습 계획](https://preporato.com/blog/ccar-p-study-plan-6-week-preparation-2026)
-- [CCA-F vs CCAR-P: 어느 것을 응시할까](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
+- [CCAR-F vs CCAR-P: 어느 것을 응시할까](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
 - [Developer - Professional vs Architect - Professional](https://preporato.com/blog/claude-developer-professional-vs-architect-professional-2026)
 
 **연습:**

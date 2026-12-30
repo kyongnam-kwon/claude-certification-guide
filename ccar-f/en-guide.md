@@ -1,6 +1,6 @@
-# Claude Certified Architect - Foundations (CCA-F): The Complete Study Guide
+# Claude Certified Architect - Foundations (CCAR-F): The Complete Study Guide
 
-A full preparation guide for Anthropic's CCA-F exam. Part I teaches the technology the exam draws from, organized by topic. Part II re-indexes the same material by exam domain for revision. Part III covers exam strategy, worked questions, and a pre-exam checklist.
+A full preparation guide for Anthropic's CCAR-F exam. Part I teaches the technology the exam draws from, organized by topic. Part II re-indexes the same material by exam domain for revision. Part III covers exam strategy, worked questions, and a pre-exam checklist.
 
 Maintained by [preporato.com](https://preporato.com). Facts checked in December 2026 against the official exam guide (version 1.2, December 2026), Anthropic's program pages, and the current Claude API and Claude Code documentation.
 
@@ -41,7 +41,7 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 ## Introduction
 
-CCA-F (Claude Certified Architect - Foundations) is Anthropic's certification for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. It launched on March 12, 2026 as the program's first exam and now sits inside a five-certification program (see the [repo root](../en-README.md) for the full comparison). Anthropic's current exam guide (version 1.2, December 2026) gives the exam code as **CCAR-F**; this guide keeps CCA-F, the name most candidates know it by.
+CCAR-F (Claude Certified Architect - Foundations) is Anthropic's certification for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. It launched on March 12, 2026 as the program's first exam and now sits inside a five-certification program (see the [repo root](../en-README.md) for the full comparison). Anthropic's current exam guide (version 1.2, December 2026) gives the exam code as **CCAR-F**; this guide uses CCAR-F; older material calls it CCA-F.
 
 Version 1.2 keeps the domains, weights, length and passing score of version 1.1. It lists every item as multiple choice, and it adds material to three tasks: enforced configuration in Claude Code (Section 5.4), limits, system prompt flags and `REVIEW.md` for pipeline runs (Section 5.8), and sliding windows and the context cost of tool definitions (Section 7.2).
 
@@ -53,7 +53,7 @@ The exam is written from production judgment. Questions describe running systems
 
 | | |
 |---|---|
-| Exam code | CCAR-F in the official guide (version 1.2); widely known as CCA-F |
+| Exam code | CCAR-F in the official guide (version 1.2); formerly known as CCA-F |
 | Questions | 60 |
 | Duration | 120 minutes to answer, about 135 minutes of seat time |
 | Passing score | 720 on a 100-1000 scaled score, with percent correct per domain on the report |
@@ -1070,7 +1070,7 @@ Twelve fresh questions in the exam's style, with reasoning. (These are written f
 - **Days 8-21: build.** Work through [the Claude Developer Platform docs](https://platform.claude.com/docs) and [the Claude Code docs](https://code.claude.com/docs) with a project open: an agent with tools and a real loop, an MCP server, a Claude Code setup with CLAUDE.md hierarchy, one hook, one skill, and a headless CI invocation. Part I of this guide is your reading companion; the exam rewards people who have hit these failure modes personally. If you want these builds checked, the [hands-on projects](https://preporato.com/certificates/claude-certified-architect) (paid) cover the same ground with automatic rubric grading.
 - **Days 22-30: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo to see the format, then take [full-length, timed, scenario-format practice tests](https://preporato.com/certificates/claude-certified-architect). Review per-domain results, re-read the matching Part II notes, and spend the final days on your two weakest domains. The night before, review Part III's tables and the [cheat sheet](https://preporato.com/blog/claude-certified-architect-cheat-sheet-2026).
 
-The expanded week-by-week version: [30-day CCA-F study plan](https://preporato.com/blog/cca-f-study-plan-30-day-preparation).
+The expanded week-by-week version: [30-day CCAR-F study plan](https://preporato.com/blog/cca-f-study-plan-30-day-preparation).
 
 ## Pre-exam checklist
 
@@ -1116,12 +1116,12 @@ You are ready when every line is true:
   - [Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api): the API foundation everything else builds on
 
 **Free articles (preporato.com):**
-- [CCA-F complete guide](https://preporato.com/blog/claude-certified-architect-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-architect-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/cca-f-exam-domains-complete-breakdown-2026) · [Exam format](https://preporato.com/blog/cca-f-exam-format-structure-what-to-expect) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-cca-f-first-attempt-2026) · [Hardest topics by attempt data](https://preporato.com/blog/hardest-cca-f-exam-topics-practice-attempt-data-2026)
+- [CCAR-F complete guide](https://preporato.com/blog/claude-certified-architect-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-architect-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/cca-f-exam-domains-complete-breakdown-2026) · [Exam format](https://preporato.com/blog/cca-f-exam-format-structure-what-to-expect) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-cca-f-first-attempt-2026) · [Hardest topics by attempt data](https://preporato.com/blog/hardest-cca-f-exam-topics-practice-attempt-data-2026)
 - Technical guides: [hooks](https://preporato.com/blog/claude-code-hooks-explained-cca-f-guide) · [subagent orchestration](https://preporato.com/blog/claude-code-subagents-orchestration-patterns-cca-f) · [MCP tool design](https://preporato.com/blog/mcp-tool-design-best-practices-cca-f) · [MCP architecture](https://preporato.com/blog/model-context-protocol-mcp-architecture-guide-2026) · [structured output](https://preporato.com/blog/structured-output-prompt-engineering-claude-cca-f) · [CLAUDE.md context management](https://preporato.com/blog/claude-md-context-management-best-practices-2026) · [permissions precedence](https://preporato.com/blog/claude-code-permissions-settings-precedence-guide)
 
 **Practice:**
 - [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
-- [The CCA-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
+- [The CCAR-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
 - (Paid) [Six full-length scenario-format practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect) built on the exact domain weights
 - (Paid) [12 hands-on projects](https://preporato.com/certificates/claude-certified-architect): build-and-submit work (agentic loops, hub-and-spoke systems, MCP servers, extraction pipelines) graded automatically against a rubric
 
