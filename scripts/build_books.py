@@ -20,6 +20,7 @@ import build  # noqa: E402  (the practice-page builder: banks, option order, lin
 
 ROOT = build.ROOT
 REPO = build.REPO
+FILES_REPO = "https://github.com/kyongnam-kwon/claude-certification-guide"  # where the en- files live
 PANDOC = os.environ.get("PANDOC", "pandoc")
 CHROME = os.environ.get("CHROME", "chromium")
 EDITION = "December 2026 edition"
@@ -41,10 +42,10 @@ def absolute_links(text, exam):
             return f"[{label}](#practice-questions)"
         if target.startswith("./en-guide.md#"):
             return f"[{label}]({target[len('./en-guide.md'):]})"
-        path = os.path.normpath(os.path.join(exam, target.split("#")[0]))
+        path = os.path.normpath(os.path.join(build.FOLDERS.get(exam, exam), target.split("#")[0])).replace("\\", "/")
         anchor = "#" + target.split("#", 1)[1] if "#" in target else ""
         kind = "tree" if target.endswith("/") or "." not in os.path.basename(path) else "blob"
-        return f"[{label}]({REPO}/{kind}/main/{path}{anchor})"
+        return f"[{label}]({FILES_REPO}/{kind}/main/{path}{anchor})"
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", fix, text)
 
 
@@ -112,9 +113,9 @@ def front_page(bank):
 def build_pdf(exam, bank, body_md, tmp):
     src = tmp / f"{exam}.md"
     html = tmp / f"{exam}.html"
-    css = (HERE / "book.css").read_text().replace("__FOOTER__", f"{bank['code']} study guide · Full practice tests: {bank['cert_page'].replace('https://', '')}")
-    (tmp / "book.css").write_text(css)
-    src.write_text(front_page(bank) + body_md)
+    css = (HERE / "book.css").read_text(encoding="utf-8").replace("__FOOTER__", f"{bank['code']} study guide · Full practice tests: {bank['cert_page'].replace('https://', '')}")
+    (tmp / "book.css").write_text(css, encoding="utf-8")
+    src.write_text(front_page(bank) + body_md, encoding="utf-8")
     run([PANDOC, "-f", "gfm", "-t", "html5", "--standalone", "--embed-resources",
          "--metadata", f"title={bank['code']} study guide", "--metadata", "lang=en",
          "--css", str(tmp / "book.css"), "-o", str(html), str(src)])
@@ -125,10 +126,10 @@ def build_pdf(exam, bank, body_md, tmp):
 
 
 def build_cover(exam, bank, tmp):
-    page = (HERE / "cover.html").read_text()
+    page = (HERE / "cover.html").read_text(encoding="utf-8")
     page = page.replace("__CODE__", bank["code"]).replace("__NAME__", bank["name"]).replace("__EDITION__", EDITION)
     path = tmp / f"{exam}-cover.html"
-    path.write_text(page)
+    path.write_text(page, encoding="utf-8")
     png = tmp / f"{exam}-cover.png"
     run([CHROME, "--headless", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
          f"--screenshot={png}", "--window-size=1600,2400", path.as_uri()], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -137,7 +138,7 @@ def build_cover(exam, bank, tmp):
 
 def build_epub(exam, bank, body_md, tmp):
     src = tmp / f"{exam}-epub.md"
-    src.write_text(body_md)
+    src.write_text(body_md, encoding="utf-8")
     out = OUT / f"{exam}-study-guide.epub"
     run([PANDOC, "-f", "gfm", "-t", "epub3", "--toc", "--toc-depth=2", "--split-level=1",
          "--epub-cover-image", str(build_cover(exam, bank, tmp)),
@@ -158,7 +159,7 @@ def main():
         for exam in build.EXAMS:
             bank = build.load_bank(exam)
             questions = build.arrange(bank)
-            guide = absolute_links((ROOT / exam / "en-guide.md").read_text(), exam)
+            guide = absolute_links((build.folder(exam) / "en-guide.md").read_text(encoding="utf-8"), exam)
             body = guide.rstrip() + "\n\n" + appendix(bank, questions)
             pdf = build_pdf(exam, bank, body, tmp)
             epub = build_epub(exam, bank, body, tmp)

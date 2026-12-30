@@ -20,11 +20,16 @@ ROOT = Path(__file__).resolve().parents[1]
 EXAMS = ["ccao-f", "ccdv-f", "ccdv-p", "cca-f", "ccar-p"]
 LETTERS = "ABCDE"
 REPO = "https://github.com/preporato/claude-certification-guide"
+FOLDERS = {"cca-f": "ccar-f"}  # exam (bank and download name) -> its folder in this repo
+
+
+def folder(exam):
+    return ROOT / FOLDERS.get(exam, exam)
 WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
 
 
 def load_bank(exam):
-    return json.loads((ROOT / "practice" / f"{exam}.json").read_text())
+    return json.loads((ROOT / "practice" / f"{exam}.json").read_text(encoding="utf-8"))
 
 
 def github_slug(heading):
@@ -36,7 +41,7 @@ def github_slug(heading):
 
 def guide_domain_anchors(exam):
     """Anchors of the guide's Part II domain sections, in order."""
-    text = (ROOT / exam / "en-guide.md").read_text()
+    text = (folder(exam) / "en-guide.md").read_text(encoding="utf-8")
     return [github_slug(h) for h in re.findall(r"^## (Domain \d+:.*)$", text, re.M)]
 
 
@@ -216,7 +221,7 @@ def render_app(banks):
             "scenarios": bank.get("scenarios", []),
             "questions": questions,
         })
-    template = (ROOT / "scripts" / "practice-test.html").read_text()
+    template = (ROOT / "scripts" / "practice-test.html").read_text(encoding="utf-8")
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return template.replace("/*__BANKS__*/[]", payload)
 
@@ -226,7 +231,7 @@ def main():
     for exam in EXAMS:
         bank = load_bank(exam)
         questions = arrange(bank)
-        (ROOT / exam / "en-practice-questions.md").write_text(render_markdown(bank, questions))
+        (folder(exam) / "en-practice-questions.md").write_text(render_markdown(bank, questions), encoding="utf-8")
         banks.append((bank, questions))
         spread = {}
         for q in questions:
@@ -234,7 +239,7 @@ def main():
                 spread[q["answer"][0]] = spread.get(q["answer"][0], 0) + 1
         print(f"{exam}: {len(questions)} questions, single-answer spread {dict(sorted(spread.items()))}")
     (ROOT / "docs").mkdir(exist_ok=True)
-    (ROOT / "docs" / "index.html").write_text(render_app(banks))
+    (ROOT / "docs" / "index.html").write_text(render_app(banks), encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("")
     print("docs/index.html written")
 
