@@ -431,7 +431,7 @@ Four layers, in order. Each builds on the previous, and the free layers take you
 |------|----------|------|
 | 1. Learn the vocabulary | The official exam guide and Partner Academy prep courses, plus the [Claude Academy courses](https://academy.claude.com/courses) mapped in Resources | Free |
 | 2. Go to the source | The [Claude Help Center](https://support.claude.com) (Projects, Skills, research, code-executed analysis, connectors, memory and incognito) and the [Anthropic Usage Policy](https://www.anthropic.com/legal/aup) | Free |
-| 3. First calibration | [30 practice questions with explanations](./practice-questions.md) in this repo | Free |
+| 3. First calibration | [30 practice questions with explanations](./en-practice-questions.md) in this repo | Free |
 | 4. Full calibration | [Full-length timed practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-associate-foundations) on Preporato, including 70-question tests in the current format; the page has free sample questions to try first | Paid |
 
 Steps 1-3 cost nothing and tell you honestly where you stand. Step 4 is how you close the gap they reveal.
@@ -572,7 +572,7 @@ Twelve fresh questions in the exam's style. (Written for this guide; timed full-
 
 - **Week 1: official baseline.** Check that your employer is in the [Claude Partner Network](https://claude.com/partners) (registration needs your company email). Read the current exam guide (version 1.1), complete the Partner Academy prep course, and take the AI Fluency course. Map yourself against the six domains and their skills.
 - **Week 2: deliberate product practice.** Use every capability the blueprint names on your own work: configure a Project with instructions, knowledge, and a Skill for a recurring task; connect a workplace source; run research and verify its citations; analyze a de-identified spreadsheet with code execution; review, edit, and delete memories; try an incognito chat. Practice the judgment side deliberately: classify three real outputs as ready, needing revision, or needing human correction, and label every step of one of your team's workflows AI-executed, human-reviewed, or human-retained.
-- **Week 3: calibrate.** Start with the [30 practice questions](./practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-associate-foundations) with per-domain review, and a final pass on the two judgment-heavy domains (output evaluation and governance). The night before: Part III here plus the [cheat sheet](https://preporato.com/blog/claude-certified-associate-foundations-cheat-sheet-2026).
+- **Week 3: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-associate-foundations) with per-domain review, and a final pass on the two judgment-heavy domains (output evaluation and governance). The night before: Part III here plus the [cheat sheet](https://preporato.com/blog/claude-certified-associate-foundations-cheat-sheet-2026).
 
 Expanded version: [3-week CCAO-F study plan](https://preporato.com/blog/ccao-f-study-plan-3-week-preparation-2026).
 
@@ -616,7 +616,7 @@ Expanded version: [3-week CCAO-F study plan](https://preporato.com/blog/ccao-f-s
 - [What changed in December 2026](https://preporato.com/blog/ccao-f-exam-changes-december-2026) · [CCAO-F complete guide](https://preporato.com/blog/claude-certified-associate-foundations-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-associate-foundations-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/ccao-f-exam-domains-complete-breakdown-2026) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-ccao-f-first-attempt-2026) · [CCAO-F vs CCDV-F](https://preporato.com/blog/ccao-f-vs-ccdv-f-which-claude-certification-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCAO-F page on Preporato](https://preporato.com/certificates/claude-certified-associate-foundations): free sample questions, then (paid) full-length timed practice tests and a 500-card flashcard deck
 
 ---

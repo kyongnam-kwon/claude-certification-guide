@@ -567,13 +567,13 @@ A colleague found a free third-party Skill online that promises to summarize any
 
 ## Where to go next
 
-- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCAO-F study guide](./guide.md):
-  - [Task Definition and Prompting](./guide.md#domain-1-task-definition-and-prompting-15)
-  - [Output Evaluation and Quality Control](./guide.md#domain-2-output-evaluation-and-quality-control-20)
-  - [Capability, Model, and Context Selection](./guide.md#domain-3-capability-model-and-context-selection-15)
-  - [Workflow Design and Integration](./guide.md#domain-4-workflow-design-and-integration-18)
-  - [Configuration and Knowledge Management](./guide.md#domain-5-configuration-and-knowledge-management-15)
-  - [Responsible Use, Data Protection, and Governance](./guide.md#domain-6-responsible-use-data-protection-and-governance-17)
+- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCAO-F study guide](./en-guide.md):
+  - [Task Definition and Prompting](./en-guide.md#domain-1-task-definition-and-prompting-15)
+  - [Output Evaluation and Quality Control](./en-guide.md#domain-2-output-evaluation-and-quality-control-20)
+  - [Capability, Model, and Context Selection](./en-guide.md#domain-3-capability-model-and-context-selection-15)
+  - [Workflow Design and Integration](./en-guide.md#domain-4-workflow-design-and-integration-18)
+  - [Configuration and Knowledge Management](./en-guide.md#domain-5-configuration-and-knowledge-management-15)
+  - [Responsible Use, Data Protection, and Governance](./en-guide.md#domain-6-responsible-use-data-protection-and-governance-17)
 - **Practice at full length.** The [CCAO-F page on Preporato](https://preporato.com/certificates/claude-certified-associate-foundations) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.
 
 Found a mistake in a question? [Open an issue](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml) and we'll fix it.

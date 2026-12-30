@@ -894,7 +894,7 @@ Five layers, in order. Each builds on the previous, and the free layers take you
 |------|----------|------|
 | 1. Learn the vocabulary | [Anthropic Partner Academy courses](https://claude.com/partners), the official exam guide, and the [Claude Academy courses](https://academy.claude.com/courses) mapped in Resources | Free |
 | 2. Go to the source | [The Claude Developer Platform docs](https://platform.claude.com/docs) (API, tool use, Agent SDK, MCP) and [the Claude Code docs](https://code.claude.com/docs) | Free |
-| 3. First calibration | [30 practice questions with explanations](./practice-questions.md) in this repo | Free |
+| 3. First calibration | [30 practice questions with explanations](./en-practice-questions.md) in this repo | Free |
 | 4. Full calibration | [Six full-length scenario-format practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect) on Preporato, built on the exact domain weights; the page has free sample questions to try first | Paid |
 | 5. Prove it hands-on | [12 auto-graded build-and-submit projects](https://preporato.com/certificates/claude-certified-architect): agentic loops, hub-and-spoke systems, MCP servers, extraction pipelines | Paid |
 
@@ -1068,7 +1068,7 @@ Twelve fresh questions in the exam's style, with reasoning. (These are written f
 
 - **Days 1-7: official baseline.** Check that your employer is in the [Claude Partner Network](https://claude.com/partners) (registration needs your company email), complete the Partner Academy architect courses, read the official exam guide, and map your experience against the five domains.
 - **Days 8-21: build.** Work through [the Claude Developer Platform docs](https://platform.claude.com/docs) and [the Claude Code docs](https://code.claude.com/docs) with a project open: an agent with tools and a real loop, an MCP server, a Claude Code setup with CLAUDE.md hierarchy, one hook, one skill, and a headless CI invocation. Part I of this guide is your reading companion; the exam rewards people who have hit these failure modes personally. If you want these builds checked, the [hands-on projects](https://preporato.com/certificates/claude-certified-architect) (paid) cover the same ground with automatic rubric grading.
-- **Days 22-30: calibrate.** Start with the [30 practice questions](./practice-questions.md) in this repo to see the format, then take [full-length, timed, scenario-format practice tests](https://preporato.com/certificates/claude-certified-architect). Review per-domain results, re-read the matching Part II notes, and spend the final days on your two weakest domains. The night before, review Part III's tables and the [cheat sheet](https://preporato.com/blog/claude-certified-architect-cheat-sheet-2026).
+- **Days 22-30: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo to see the format, then take [full-length, timed, scenario-format practice tests](https://preporato.com/certificates/claude-certified-architect). Review per-domain results, re-read the matching Part II notes, and spend the final days on your two weakest domains. The night before, review Part III's tables and the [cheat sheet](https://preporato.com/blog/claude-certified-architect-cheat-sheet-2026).
 
 The expanded week-by-week version: [30-day CCA-F study plan](https://preporato.com/blog/cca-f-study-plan-30-day-preparation).
 
@@ -1120,7 +1120,7 @@ You are ready when every line is true:
 - Technical guides: [hooks](https://preporato.com/blog/claude-code-hooks-explained-cca-f-guide) · [subagent orchestration](https://preporato.com/blog/claude-code-subagents-orchestration-patterns-cca-f) · [MCP tool design](https://preporato.com/blog/mcp-tool-design-best-practices-cca-f) · [MCP architecture](https://preporato.com/blog/model-context-protocol-mcp-architecture-guide-2026) · [structured output](https://preporato.com/blog/structured-output-prompt-engineering-claude-cca-f) · [CLAUDE.md context management](https://preporato.com/blog/claude-md-context-management-best-practices-2026) · [permissions precedence](https://preporato.com/blog/claude-code-permissions-settings-precedence-guide)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCA-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
 - (Paid) [Six full-length scenario-format practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect) built on the exact domain weights
 - (Paid) [12 hands-on projects](https://preporato.com/certificates/claude-certified-architect): build-and-submit work (agentic loops, hub-and-spoke systems, MCP servers, extraction pipelines) graded automatically against a rubric

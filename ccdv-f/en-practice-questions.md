@@ -577,15 +577,15 @@ An agent calls `create_shipment` with inputs that sometimes have the wrong type 
 
 ## Where to go next
 
-- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCDV-F study guide](./guide.md):
-  - [Agents and Workflows](./guide.md#domain-1-agents-and-workflows-17)
-  - [Applications and Integration](./guide.md#domain-2-applications-and-integration-20)
-  - [Claude Code](./guide.md#domain-3-claude-code-8)
-  - [Eval, Testing, and Debugging](./guide.md#domain-4-eval-testing-and-debugging-10)
-  - [Model Selection and Optimization](./guide.md#domain-5-model-selection-and-optimization-12)
-  - [Prompt and Context Engineering](./guide.md#domain-6-prompt-and-context-engineering-15)
-  - [Security and Safety](./guide.md#domain-7-security-and-safety-8)
-  - [Tools and MCP](./guide.md#domain-8-tools-and-mcp-10)
+- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCDV-F study guide](./en-guide.md):
+  - [Agents and Workflows](./en-guide.md#domain-1-agents-and-workflows-17)
+  - [Applications and Integration](./en-guide.md#domain-2-applications-and-integration-20)
+  - [Claude Code](./en-guide.md#domain-3-claude-code-8)
+  - [Eval, Testing, and Debugging](./en-guide.md#domain-4-eval-testing-and-debugging-10)
+  - [Model Selection and Optimization](./en-guide.md#domain-5-model-selection-and-optimization-12)
+  - [Prompt and Context Engineering](./en-guide.md#domain-6-prompt-and-context-engineering-15)
+  - [Security and Safety](./en-guide.md#domain-7-security-and-safety-8)
+  - [Tools and MCP](./en-guide.md#domain-8-tools-and-mcp-10)
 - **Practice at full length.** The [CCDV-F page on Preporato](https://preporato.com/certificates/claude-certified-developer-foundations) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.
 
 Found a mistake in a question? [Open an issue](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml) and we'll fix it.

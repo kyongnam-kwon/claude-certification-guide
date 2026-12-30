@@ -585,12 +585,12 @@ Two internal documents disagree about the warranty period: a 2024 policy says 12
 
 ## Where to go next
 
-- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCA-F study guide](./guide.md):
-  - [Agentic Architecture & Orchestration](./guide.md#domain-1-agentic-architecture--orchestration-27)
-  - [Tool Design & MCP Integration](./guide.md#domain-2-tool-design--mcp-integration-18)
-  - [Claude Code Configuration & Workflows](./guide.md#domain-3-claude-code-configuration--workflows-20)
-  - [Prompt Engineering & Structured Output](./guide.md#domain-4-prompt-engineering--structured-output-20)
-  - [Context Management & Reliability](./guide.md#domain-5-context-management--reliability-15)
+- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCA-F study guide](./en-guide.md):
+  - [Agentic Architecture & Orchestration](./en-guide.md#domain-1-agentic-architecture--orchestration-27)
+  - [Tool Design & MCP Integration](./en-guide.md#domain-2-tool-design--mcp-integration-18)
+  - [Claude Code Configuration & Workflows](./en-guide.md#domain-3-claude-code-configuration--workflows-20)
+  - [Prompt Engineering & Structured Output](./en-guide.md#domain-4-prompt-engineering--structured-output-20)
+  - [Context Management & Reliability](./en-guide.md#domain-5-context-management--reliability-15)
 - **Practice at full length.** The [CCA-F page on Preporato](https://preporato.com/certificates/claude-certified-architect) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.
 
 Found a mistake in a question? [Open an issue](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml) and we'll fix it.

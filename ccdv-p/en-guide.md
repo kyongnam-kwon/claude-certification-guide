@@ -36,11 +36,11 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 CCDV-P (Claude Certified Developer - Professional) is Anthropic's Professional-tier developer exam, live since November 17, 2026. It certifies the engineer who **operates** Claude systems in production: keeps them reliable under load, instruments and monitors them, diagnoses failures that only show up across thousands of traces, gates releases with evaluation, controls cost and latency across a fleet, hardens tool-using agents against adversarial input, and increasingly runs fleets of coding agents that do engineering work under supervision.
 
-The exam assumes everything [CCDV-F](../ccdv-f/) covers (the Messages API, tools, the Agent SDK, Claude Code) and asks what happens after launch. Most items show evidence from a running system (an error mix, usage numbers, a trace, a judge's agreement rate, a red-team finding) and ask what explains it and what fixes it. Wrong options are usually things that help a little or help later; the right one addresses the cause the evidence points to.
+The exam assumes everything [CCDV-F](../ccdv-f/en-README.md) covers (the Messages API, tools, the Agent SDK, Claude Code) and asks what happens after launch. Most items show evidence from a running system (an error mix, usage numbers, a trace, a judge's agreement rate, a red-team finding) and ask what explains it and what fixes it. Wrong options are usually things that help a little or help later; the right one addresses the cause the evidence points to.
 
 **Who should take it:** senior and staff engineers, platform and site reliability engineers extending their practice to LLM systems, and solutions engineers accountable for live Claude applications. Anthropic's guide expects daily work with the Claude APIs and SDKs (Messages API, Agent SDK, Claude Managed Agents), Claude Code and MCP, an understanding of how first-party API deployments differ from cloud-platform ones, and at least one tool-using agent built and deployed in production. CCDV-F is recommended preparation but not a prerequisite.
 
-**How it differs from [CCAR-P](../ccar-p/):** the architect exam asks which design to choose and what to commit to stakeholders; the developer exam asks how to run it, measure it, and fix it once it is live.
+**How it differs from [CCAR-P](../ccar-p/en-README.md):** the architect exam asks which design to choose and what to commit to stakeholders; the developer exam asks how to run it, measure it, and fix it once it is live.
 
 ## Exam format
 
@@ -469,7 +469,7 @@ Five layers, in order. Anthropic's practice exam was retired when the exams move
 |------|----------|------|
 | 1. Learn the vocabulary | The official exam guide and the free Developer - Professional prep courses on the Anthropic Partner Academy; the CCDV-F guide as assumed knowledge | Free |
 | 2. Go to the source | [The Claude Developer Platform docs](https://platform.claude.com/docs) (errors, rate limits, caching, context management, observability, security) and [the Claude Code docs](https://code.claude.com/docs) (settings, permissions, hooks, plugins, headless) | Free |
-| 3. First calibration | [30 practice questions with explanations](./practice-questions.md) in this repo | Free |
+| 3. First calibration | [30 practice questions with explanations](./en-practice-questions.md) in this repo | Free |
 | 4. Full calibration | [Full-length timed practice exams and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-developer-professional) on Preporato, written to the guide's domains and skills; the page has free sample questions to try first | Paid |
 | 5. Operate something | Run one tool-using agent with tracing, cost telemetry, SLOs, a gating eval suite, layered guardrails, and a postmortem practice, as the official guide recommends | Free |
 
@@ -609,11 +609,11 @@ Twelve fresh questions in the exam's style. (Written for this guide; timed full-
 
 ## 6-week study plan
 
-- **Week 1: baseline.** Read the official exam guide and the free Developer - Professional prep courses. Re-read the [CCDV-F guide](../ccdv-f/guide.md) as assumed knowledge and map yourself against the 25 skills.
+- **Week 1: baseline.** Read the official exam guide and the free Developer - Professional prep courses. Re-read the [CCDV-F guide](../ccdv-f/en-guide.md) as assumed knowledge and map yourself against the 25 skills.
 - **Weeks 2-3: reliability, observability, and evaluation.** Build per-class error handling and fallbacks for an agent you run; add traces, usage metrics, and cache hit rate; define three SLIs with SLOs; build a regression suite and calibrate an LLM judge against human labels.
 - **Week 4: security and cost.** Red-team your agent against the private data + untrusted input + external communication combination and close what you find with deterministic controls; model its cost per task and test caching, routing, and effort changes.
 - **Week 5: fleets.** Run parallel Claude Code agents on worktrees, configure an unattended CI job with a permission mode, a turn limit and a budget, and write managed settings for a hypothetical organization.
-- **Week 6: calibrate.** Start with the [30 practice questions](./practice-questions.md) in this repo, then take [full-length timed practice exams](https://preporato.com/certificates/claude-certified-developer-professional) and review every miss by domain. The night before: Part III here and the [cheat sheet](https://preporato.com/blog/claude-developer-professional-cheat-sheet-2026).
+- **Week 6: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo, then take [full-length timed practice exams](https://preporato.com/certificates/claude-certified-developer-professional) and review every miss by domain. The night before: Part III here and the [cheat sheet](https://preporato.com/blog/claude-developer-professional-cheat-sheet-2026).
 
 Expanded version: [6-week Developer - Professional study plan](https://preporato.com/blog/claude-developer-professional-study-plan-2026).
 
@@ -659,7 +659,7 @@ Expanded version: [6-week Developer - Professional study plan](https://preporato
 - [Exam guide explained](https://preporato.com/blog/claude-certified-developer-professional-exam-guide-2026) · [Exam domains](https://preporato.com/blog/claude-certified-developer-professional-exam-domains-2026) · [Cheat sheet](https://preporato.com/blog/claude-developer-professional-cheat-sheet-2026) · [20 practice questions](https://preporato.com/blog/claude-developer-professional-practice-questions-2026) · [6-week study plan](https://preporato.com/blog/claude-developer-professional-study-plan-2026) · [CCDV-F vs CCDV-P](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026) · [Developer vs Architect - Professional](https://preporato.com/blog/claude-developer-professional-vs-architect-professional-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCDV-P page on Preporato](https://preporato.com/certificates/claude-certified-developer-professional): free sample questions, then (paid) full-length timed practice exams and a 500-card flashcard deck
 
 ---

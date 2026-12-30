@@ -1,14 +1,14 @@
 # CCAR-P: Claude Certified Architect - Professional
 
-> **[📖 The Complete CCAR-P Study Guide](./guide.md)**: the full preparation guide with 8 chapters, per-domain exam notes, worked questions, the twelve trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCAR-P Study Guide](./en-guide.md)**: the full preparation guide with 8 chapters, per-domain exam notes, worked questions, the twelve trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./practice-questions.md) · [Full CCAR-P practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect-professional)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCAR-P practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect-professional)
 >
 > **Download:** [PDF](../downloads/ccar-p-study-guide.pdf) · [EPUB](../downloads/ccar-p-study-guide.epub), with the practice questions included
 >
 > **At a glance:** 8 chapters · 7 code examples · 15 worked questions · 30 practice questions · ~11,000 words
 
-The architect's Professional-level credential. CCAR-P certifies the person accountable for a Claude solution across its whole life: translating a vague business request into an architecture, selecting integration mechanisms, designing evaluation and governance into the system from day one, managing stakeholder expectations, and enabling the teams who build and operate the result. Its sibling at the same level, [CCDV-P](../ccdv-p/), certifies the engineer who runs such systems in production.
+The architect's Professional-level credential. CCAR-P certifies the person accountable for a Claude solution across its whole life: translating a vague business request into an architecture, selecting integration mechanisms, designing evaluation and governance into the system from day one, managing stakeholder expectations, and enabling the teams who build and operate the result. Its sibling at the same level, [CCDV-P](../ccdv-p/en-README.md), certifies the engineer who runs such systems in production.
 
 ## Quick facts
 
@@ -78,5 +78,5 @@ The scenario questions demand judgment that is hard to cram. This is deliberate:
 - [Developer - Professional vs Architect - Professional](https://preporato.com/blog/claude-developer-professional-vs-architect-professional-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCAR-P page on Preporato](https://preporato.com/certificates/claude-certified-architect-professional): free sample questions, then (paid) full-length timed practice tests, a 500-card flashcard deck, and auto-graded build-and-submit projects

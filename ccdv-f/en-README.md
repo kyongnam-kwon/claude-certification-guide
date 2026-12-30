@@ -2,9 +2,9 @@
 
 The developer credential. CCDV-F validates that an engineer can build real applications on the Claude platform: choosing between a workflow and an agent, calling the Messages API correctly, wiring in tools and MCP, controlling cost, grounding answers in documents, and shipping systems that are secure, tested, and debuggable.
 
-> **[📖 The Complete CCDV-F Study Guide](./guide.md)**: the full preparation guide with 8 technology chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCDV-F Study Guide](./en-guide.md)**: the full preparation guide with 8 technology chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./practice-questions.md) · [Full CCDV-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-developer-foundations)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCDV-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-developer-foundations)
 >
 > **Download:** [PDF](../downloads/ccdv-f-study-guide.pdf) · [EPUB](../downloads/ccdv-f-study-guide.epub), with the practice questions included
 >
@@ -68,5 +68,5 @@ The blueprint spreads the weight: the largest domain is a fifth of the exam, and
 - [CCDV-F vs CCA-F: which to take](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCDV-F page on Preporato](https://preporato.com/certificates/claude-certified-developer-foundations): free sample questions, then (paid) full-length timed practice tests, a 500-card flashcard deck, and auto-graded hands-on projects

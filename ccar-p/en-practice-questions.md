@@ -568,14 +568,14 @@ A team adopting Claude Code configured its repository so that pull requests writ
 
 ## Where to go next
 
-- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCAR-P study guide](./guide.md):
-  - [Solution Design and Architecture](./guide.md#domain-1-solution-design-and-architecture-18)
-  - [Claude Models, Prompting, and Context Engineering](./guide.md#domain-2-claude-models-prompting-and-context-engineering-13)
-  - [Integration](./guide.md#domain-3-integration-21)
-  - [Evaluation, Testing, and Optimization](./guide.md#domain-4-evaluation-testing-and-optimization-17)
-  - [Governance, Safety, and Risk Management](./guide.md#domain-5-governance-safety-and-risk-management-16)
-  - [Stakeholder Communication and Lifecycle Management](./guide.md#domain-6-stakeholder-communication-and-lifecycle-management-7)
-  - [Developer Productivity and Operational Enablement](./guide.md#domain-7-developer-productivity-and-operational-enablement-8)
+- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCAR-P study guide](./en-guide.md):
+  - [Solution Design and Architecture](./en-guide.md#domain-1-solution-design-and-architecture-18)
+  - [Claude Models, Prompting, and Context Engineering](./en-guide.md#domain-2-claude-models-prompting-and-context-engineering-13)
+  - [Integration](./en-guide.md#domain-3-integration-21)
+  - [Evaluation, Testing, and Optimization](./en-guide.md#domain-4-evaluation-testing-and-optimization-17)
+  - [Governance, Safety, and Risk Management](./en-guide.md#domain-5-governance-safety-and-risk-management-16)
+  - [Stakeholder Communication and Lifecycle Management](./en-guide.md#domain-6-stakeholder-communication-and-lifecycle-management-7)
+  - [Developer Productivity and Operational Enablement](./en-guide.md#domain-7-developer-productivity-and-operational-enablement-8)
 - **Practice at full length.** The [CCAR-P page on Preporato](https://preporato.com/certificates/claude-certified-architect-professional) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.
 
 Found a mistake in a question? [Open an issue](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml) and we'll fix it.

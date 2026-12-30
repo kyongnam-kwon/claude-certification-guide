@@ -569,15 +569,15 @@ A nightly CI job runs `claude -p` with flags and an MCP configuration defined in
 
 ## Where to go next
 
-- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCDV-P study guide](./guide.md):
-  - [Advanced Agent Architecture and Orchestration](./guide.md#domain-1-advanced-agent-architecture-and-orchestration-17)
-  - [Production Integration, Reliability, and Knowledge Grounding](./guide.md#domain-2-production-integration-reliability-and-knowledge-grounding-20)
-  - [Observability and Production Monitoring](./guide.md#domain-3-observability-and-production-monitoring-12)
-  - [Advanced Debugging and Incident Response](./guide.md#domain-4-advanced-debugging-and-incident-response-10)
-  - [Evaluation Engineering and Quality Assurance](./guide.md#domain-5-evaluation-engineering-and-quality-assurance-12)
-  - [Cost and Latency Optimization at Scale](./guide.md#domain-6-cost-and-latency-optimization-at-scale-8)
-  - [Runtime Guardrails and Production Security](./guide.md#domain-7-runtime-guardrails-and-production-security-11)
-  - [Agent Fleet Operations for Software Delivery](./guide.md#domain-8-agent-fleet-operations-for-software-delivery-10)
+- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [CCDV-P study guide](./en-guide.md):
+  - [Advanced Agent Architecture and Orchestration](./en-guide.md#domain-1-advanced-agent-architecture-and-orchestration-17)
+  - [Production Integration, Reliability, and Knowledge Grounding](./en-guide.md#domain-2-production-integration-reliability-and-knowledge-grounding-20)
+  - [Observability and Production Monitoring](./en-guide.md#domain-3-observability-and-production-monitoring-12)
+  - [Advanced Debugging and Incident Response](./en-guide.md#domain-4-advanced-debugging-and-incident-response-10)
+  - [Evaluation Engineering and Quality Assurance](./en-guide.md#domain-5-evaluation-engineering-and-quality-assurance-12)
+  - [Cost and Latency Optimization at Scale](./en-guide.md#domain-6-cost-and-latency-optimization-at-scale-8)
+  - [Runtime Guardrails and Production Security](./en-guide.md#domain-7-runtime-guardrails-and-production-security-11)
+  - [Agent Fleet Operations for Software Delivery](./en-guide.md#domain-8-agent-fleet-operations-for-software-delivery-10)
 - **Practice at full length.** The [CCDV-P page on Preporato](https://preporato.com/certificates/claude-certified-developer-professional) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.
 
 Found a mistake in a question? [Open an issue](https://github.com/preporato/claude-certification-guide/issues/new?template=outdated-fact.yml) and we'll fix it.

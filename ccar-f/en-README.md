@@ -2,11 +2,11 @@
 
 The original Anthropic certification (launched March 12, 2026) and the credential for people who build production-grade Claude systems end to end: agentic architectures, multi-agent orchestration, prompt and context engineering for reliability, and the tools and MCP servers agents depend on. Anthropic's current exam guide (version 1.2, December 2026) gives its exam code as **CCAR-F**; most candidates still know it as CCA-F.
 
-Where [CCDV-F](../ccdv-f/) certifies platform mechanics, CCA-F certifies the assembly of those mechanics into working systems.
+Where [CCDV-F](../ccdv-f/en-README.md) certifies platform mechanics, CCA-F certifies the assembly of those mechanics into working systems.
 
-> **[📖 The Complete CCA-F Study Guide](./guide.md)**: the full preparation guide with 8 technology chapters, per-domain exam notes, worked questions, anti-patterns, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCA-F Study Guide](./en-guide.md)**: the full preparation guide with 8 technology chapters, per-domain exam notes, worked questions, anti-patterns, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./practice-questions.md) · [Full CCA-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCA-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-architect)
 >
 > **Download:** [PDF](../downloads/cca-f-study-guide.pdf) · [EPUB](../downloads/cca-f-study-guide.epub), with the practice questions included
 >
@@ -42,9 +42,9 @@ Where [CCDV-F](../ccdv-f/) certifies platform mechanics, CCA-F certifies the ass
 
 **What changed in version 1.2.** The domains, weights, length and passing score stayed the same. The guide now lists every item as multiple choice, and it adds material to three tasks, all covered in the study guide:
 
-- **3.1:** permission rules and hooks as enforced configuration, and how to choose between them and CLAUDE.md ([Section 5.4](./guide.md#54-permission-rules-and-hooks-enforced-configuration))
-- **3.6:** `--max-turns`, `--max-budget-usd`, `--system-prompt`, `--append-system-prompt`, and `REVIEW.md` ([Section 5.8](./guide.md#58-cicd-and-headless-mode))
-- **5.1:** sliding windows, and the context that tool definitions consume ([Section 7.2](./guide.md#72-keeping-context-lean))
+- **3.1:** permission rules and hooks as enforced configuration, and how to choose between them and CLAUDE.md ([Section 5.4](./en-guide.md#54-permission-rules-and-hooks-enforced-configuration))
+- **3.6:** `--max-turns`, `--max-budget-usd`, `--system-prompt`, `--append-system-prompt`, and `REVIEW.md` ([Section 5.8](./en-guide.md#58-cicd-and-headless-mode))
+- **5.1:** sliding windows, and the context that tool definitions consume ([Section 7.2](./en-guide.md#72-keeping-context-lean))
 
 Two things stand out in this blueprint:
 
@@ -53,7 +53,7 @@ Two things stand out in this blueprint:
 
 ## The scenario format
 
-The official guide publishes six scenarios, and each sitting presents four of them at random: a customer support resolution agent, code generation with Claude Code, a multi-agent research system, developer productivity tooling, Claude Code in continuous integration, and structured data extraction. Questions arrive inside these running systems, so a question about a context-management failure or a tool-design flaw comes with a concrete architecture around it. The [guide](./guide.md#the-six-production-scenarios) describes each one and what it tends to test.
+The official guide publishes six scenarios, and each sitting presents four of them at random: a customer support resolution agent, code generation with Claude Code, a multi-agent research system, developer productivity tooling, Claude Code in continuous integration, and structured data extraction. Questions arrive inside these running systems, so a question about a context-management failure or a tool-design flaw comes with a concrete architecture around it. The [guide](./en-guide.md#the-six-production-scenarios) describes each one and what it tends to test.
 
 You can't choose your scenarios, so prepare for all six. Practicing only with isolated flashcard-style questions leaves you unprepared for reasoning inside a running system; make sure some of your practice mirrors the scenario format.
 
@@ -83,7 +83,7 @@ You can't choose your scenarios, so prepare for all six. Practicing only with is
 - [CCA-F vs CCAR-P: which to take](https://preporato.com/blog/cca-f-vs-ccar-p-which-claude-certification-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCA-F page on Preporato](https://preporato.com/certificates/claude-certified-architect): free sample questions to start, then the full tests below
 - (Paid) [Six full-length scenario-format practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect) built on the exact domain weights
 - (Paid) [12 hands-on projects](https://preporato.com/certificates/claude-certified-architect): build-and-submit work (agentic loops, hub-and-spoke systems, MCP servers, extraction pipelines) graded automatically against a rubric

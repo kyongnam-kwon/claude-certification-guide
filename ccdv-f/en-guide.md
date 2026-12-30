@@ -36,7 +36,7 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 CCDV-F (Claude Certified Developer - Foundations) is the developer credential in Anthropic's program. It validates that an engineer can build real applications on the Claude platform: choosing between a workflow and an agent, calling the Messages API correctly, wiring in tools and MCP, controlling cost, grounding answers in documents, and shipping systems that are secure, tested, and debuggable.
 
-The blueprint is broad. No domain is above 20%, and items are written as engineering judgments: read a trace, an error body, a request, or usage data, then pick the change that fixes the cause. Where [CCA-F](../cca-f/) certifies assembling production systems and [CCAR-P](../ccar-p/) certifies owning solutions, CCDV-F certifies platform depth. Its sibling [CCDV-P](../ccdv-p/) takes the same platform into production operations at scale.
+The blueprint is broad. No domain is above 20%, and items are written as engineering judgments: read a trace, an error body, a request, or usage data, then pick the change that fixes the cause. Where [CCA-F](../ccar-f/en-README.md) certifies assembling production systems and [CCAR-P](../ccar-p/en-README.md) certifies owning solutions, CCDV-F certifies platform depth. Its sibling [CCDV-P](../ccdv-p/en-README.md) takes the same platform into production operations at scale.
 
 **Who should take it:** engineers with 1-5 years of software experience plus 6+ months of hands-on Claude or LLM work, fluent in Python or TypeScript, REST APIs, and the command line. These are recommendations rather than enforced prerequisites.
 
@@ -730,7 +730,7 @@ Five layers, in order. Each builds on the previous, and the free layers take you
 |------|----------|------|
 | 1. Learn the vocabulary | The official exam guide and Partner Academy prep course, plus the [Claude Academy courses](https://academy.claude.com/courses) mapped in Resources | Free |
 | 2. Go to the source | [The Claude Developer Platform docs](https://platform.claude.com/docs) (Messages API, Agent SDK, Managed Agents, MCP) and [the Claude Code docs](https://code.claude.com/docs) | Free |
-| 3. First calibration | [30 practice questions with explanations](./practice-questions.md) in this repo | Free |
+| 3. First calibration | [30 practice questions with explanations](./en-practice-questions.md) in this repo | Free |
 | 4. Full calibration | [Full-length timed practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-developer-foundations) on Preporato, including 70-question tests in the current format; the page has free sample questions to try first | Paid |
 | 5. Prove it hands-on | [Auto-graded build-and-submit projects](https://preporato.com/certificates/claude-certified-developer-foundations): API integration, agents, tools, extraction pipelines | Paid |
 
@@ -912,7 +912,7 @@ client.messages.create(
 
 - **Week 1: official baseline.** Check that your employer is in the [Claude Partner Network](https://claude.com/partners) (registration needs your company email). Read the current exam guide (version 1.1), complete the Partner Academy prep course, and map yourself against all eight domains and their skills.
 - **Weeks 2-3: build against the platform.** Work through the docs with code open, as the official guide recommends: ship one tool-using agent (Agent SDK or your own loop) with a custom tool or MCP server, structured outputs, prompt caching verified with `cache_read_input_tokens`, a batch job, a grounded request with citations, an evaluation run against a golden set, and a deterministic guardrail (a hook). Spend a day in Claude Code: project CLAUDE.md, a Rules file, a Skill, a hook, headless mode. Part I of this guide is the reading companion; the [hands-on projects](https://preporato.com/certificates/claude-certified-developer-foundations) (paid) cover the same builds with automatic grading.
-- **Week 4: calibrate.** Start with the [30 practice questions](./practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-developer-foundations). Drill per-domain results, re-read the matching Part II notes, and review the trap table plus the [cheat sheet](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) the night before.
+- **Week 4: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-developer-foundations). Drill per-domain results, re-read the matching Part II notes, and review the trap table plus the [cheat sheet](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) the night before.
 
 Expanded version: [4-week CCDV-F study plan](https://preporato.com/blog/ccdv-f-study-plan-4-week-preparation-2026).
 
@@ -963,7 +963,7 @@ Expanded version: [4-week CCDV-F study plan](https://preporato.com/blog/ccdv-f-s
 - [What changed in December 2026](https://preporato.com/blog/ccdv-f-exam-changes-december-2026) · [CCDV-F complete guide](https://preporato.com/blog/claude-certified-developer-foundations-complete-guide-2026) · [Cheat sheet](https://preporato.com/blog/claude-certified-developer-foundations-cheat-sheet-2026) · [Domains breakdown](https://preporato.com/blog/ccdv-f-exam-domains-complete-breakdown-2026) · [How to pass first attempt](https://preporato.com/blog/how-to-pass-ccdv-f-first-attempt-2026) · [CCDV-F vs CCA-F](https://preporato.com/blog/ccdv-f-vs-cca-f-which-claude-certification-2026) · [CCDV-F vs Developer - Professional](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCDV-F page on Preporato](https://preporato.com/certificates/claude-certified-developer-foundations): free sample questions, then (paid) full-length timed practice tests, a 500-card flashcard deck, and auto-graded hands-on projects
 
 ---

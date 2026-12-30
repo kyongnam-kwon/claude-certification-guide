@@ -1,6 +1,6 @@
 # Practice question banks
 
-One JSON file per exam. These files are the single source for the practice pages (`<exam>/practice-questions.md`), the practice test in `docs/index.html` (one self-contained HTML file), and the question appendix in the PDF and EPUB downloads.
+One JSON file per exam. These files are the single source for the practice pages (`<exam>/en-practice-questions.md`), the practice test in `docs/index.html` (one self-contained HTML file), and the question appendix in the PDF and EPUB downloads.
 
 After editing a bank, rebuild with `python3 scripts/build.py` (no dependencies) and commit the regenerated files with your change.
 

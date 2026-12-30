@@ -2,9 +2,9 @@
 
 The operator's credential, open since November 17, 2026. CCDV-P validates that an engineer can run Claude applications and agents in production at scale: keep them reliable under load, instrument and monitor them, diagnose failures and lead incident response, gate releases with evaluation, control cost and latency across a fleet, harden tool-using agents against hostile input, and supervise fleets of coding agents.
 
-> **[📖 The Complete CCDV-P Study Guide](./guide.md)**: the full preparation guide with 8 chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCDV-P Study Guide](./en-guide.md)**: the full preparation guide with 8 chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./practice-questions.md) · [Full CCDV-P practice tests on Preporato](https://preporato.com/certificates/claude-certified-developer-professional)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCDV-P practice tests on Preporato](https://preporato.com/certificates/claude-certified-developer-professional)
 >
 > **Download:** [PDF](../downloads/ccdv-p-study-guide.pdf) · [EPUB](../downloads/ccdv-p-study-guide.epub), with the practice questions included
 >
@@ -44,7 +44,7 @@ Most items hand you evidence from a running system (an error mix, usage numbers,
 
 ## CCDV-P or CCAR-P?
 
-Both are $175 professional exams that touch integration, evaluation, and safety. The architect exam ([CCAR-P](../ccar-p/)) asks which design to choose, what to commit to stakeholders, and how to govern it. The developer exam asks how to run the system once it is live: measure it, debug it, release changes safely, and keep it secure and affordable. If your job is on-call for a Claude system, this is the one.
+Both are $175 professional exams that touch integration, evaluation, and safety. The architect exam ([CCAR-P](../ccar-p/en-README.md)) asks which design to choose, what to commit to stakeholders, and how to govern it. The developer exam asks how to run the system once it is live: measure it, debug it, release changes safely, and keep it secure and affordable. If your job is on-call for a Claude system, this is the one.
 
 ## Study path (~6 weeks part-time)
 
@@ -75,5 +75,5 @@ Both are $175 professional exams that touch integration, evaluation, and safety.
 - [CCDV-F vs CCDV-P](https://preporato.com/blog/ccdv-f-vs-claude-certified-developer-professional-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCDV-P page on Preporato](https://preporato.com/certificates/claude-certified-developer-professional): free sample questions, then (paid) full-length timed practice tests and a 500-card flashcard deck

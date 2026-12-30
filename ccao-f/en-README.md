@@ -2,9 +2,9 @@
 
 The one Claude certification that requires no code, no API knowledge, and no engineering background. CCAO-F validates that a professional can use Claude as a core productivity tool in a business role: specifying work precisely, judging outputs before acting on them, choosing the right capability and model, setting Claude up for repeatable work, and applying data-protection and governance judgment.
 
-> **[📖 The Complete CCAO-F Study Guide](./guide.md)**: the full preparation guide with 6 chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
+> **[📖 The Complete CCAO-F Study Guide](./en-guide.md)**: the full preparation guide with 6 chapters (one per exam domain), per-domain exam notes, worked questions, trap answers, and exam-day strategy. This page is the summary; the guide is the study material.
 >
-> **Practice:** [30 practice questions](./practice-questions.md) · [Full CCAO-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-associate-foundations)
+> **Practice:** [30 practice questions](./en-practice-questions.md) · [Full CCAO-F practice tests on Preporato](https://preporato.com/certificates/claude-certified-associate-foundations)
 >
 > **Download:** [PDF](../downloads/ccao-f-study-guide.pdf) · [EPUB](../downloads/ccao-f-study-guide.epub), with the practice questions included
 >
@@ -81,5 +81,5 @@ CCAO-F fits analysts, project managers, operations leads, consultants, and profe
 - [CCAO-F vs CCDV-F: which to take](https://preporato.com/blog/ccao-f-vs-ccdv-f-which-claude-certification-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCAO-F page on Preporato](https://preporato.com/certificates/claude-certified-associate-foundations): free sample questions, then (paid) full-length timed practice tests and a 500-card flashcard deck

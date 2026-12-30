@@ -36,7 +36,7 @@ Maintained by [preporato.com](https://preporato.com). Facts checked in December 
 
 CCAR-P (Claude Certified Architect - Professional) is the top of the architect track. It certifies the person accountable for a Claude solution across its whole life: turning a vague business request into an architecture, choosing where it runs and how it connects, designing evaluation and governance in from day one, committing only to what a probabilistic system can deliver, and enabling the teams who build and operate the result.
 
-The exam reads like an enterprise engagement. Where the Foundations tier ([CCA-F](../cca-f/)) asks whether you can build a system correctly, the Professional tier asks whether you can own the solution. Most items name a binding constraint (a residency obligation, a latency ceiling, an audit requirement, a budget) and ask which option satisfies it and what trade-off it costs. Wrong options are usually true in some other context; the skill is noticing which constraint decides. Its sibling [CCDV-P](../ccdv-p/) is the Professional exam for engineers who operate Claude systems in production.
+The exam reads like an enterprise engagement. Where the Foundations tier ([CCA-F](../ccar-f/en-README.md)) asks whether you can build a system correctly, the Professional tier asks whether you can own the solution. Most items name a binding constraint (a residency obligation, a latency ceiling, an audit requirement, a budget) and ask which option satisfies it and what trade-off it costs. Wrong options are usually true in some other context; the skill is noticing which constraint decides. Its sibling [CCDV-P](../ccdv-p/en-README.md) is the Professional exam for engineers who operate Claude systems in production.
 
 **Who should take it:** solution architects with 3+ years of systems architecture or platform engineering experience and 6+ months delivering production Claude or LLM solutions. There are no formal prerequisites; CCA-F first is recommended for the vocabulary but never required, and Foundations does not convert into Professional.
 
@@ -651,7 +651,7 @@ Five layers, in order. Each builds on the previous, and the free layers take you
 |------|----------|------|
 | 1. Learn the vocabulary | The official exam guide and Partner Academy prep course, plus the [Claude Academy courses](https://academy.claude.com/courses) mapped in Resources | Free |
 | 2. Go to the source | [The Claude Developer Platform docs](https://platform.claude.com/docs) (integration, agents, evaluation, guardrails, cloud platforms) and [the Claude Code docs](https://code.claude.com/docs) | Free |
-| 3. First calibration | [30 practice questions with explanations](./practice-questions.md) in this repo | Free |
+| 3. First calibration | [30 practice questions with explanations](./en-practice-questions.md) in this repo | Free |
 | 4. Full calibration | [Full-length timed practice tests and a 500-card flashcard deck](https://preporato.com/certificates/claude-certified-architect-professional) on Preporato, including 70-question tests in the current format; the page has free sample questions to try first | Paid |
 | 5. Prove it hands-on | [Auto-graded build-and-submit projects](https://preporato.com/certificates/claude-certified-architect-professional) at the architecture level | Paid |
 
@@ -826,7 +826,7 @@ Fifteen fresh questions in the exam's style. (Written for this guide; timed full
 
 - **Weeks 1-2: baseline and gap map.** Check that your employer is in the [Claude Partner Network](https://claude.com/partners) (registration needs your company email). Read the current exam guide (version 1.1), complete the Partner Academy prep course, and map your experience against all seven domains and 39 skills honestly. Most candidates' gaps are governance, deployment surfaces, and evaluation design.
 - **Weeks 3-4: the enterprise domains.** Work through the platform docs on integration, cloud deployment, and evaluation while practicing the judgment tables here (pattern and surface selection, reliability controls, root-cause isolation, migration). Run one experiment with several trials per case, calibrate one LLM judge against human labels, and write one ADR and one handoff runbook for a hypothetical engagement. The [hands-on projects](https://preporato.com/certificates/claude-certified-architect-professional) (paid) cover this ground with automatic grading.
-- **Weeks 5-6: calibrate.** Start with the [30 practice questions](./practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-architect-professional). With seven domains, a comfortable average can hide a failing domain, so read the per-domain breakdown ruthlessly and drill the weak two. Final week: Part III daily, the [cheat sheet](https://preporato.com/blog/claude-certified-architect-professional-cheat-sheet-2026) the night before.
+- **Weeks 5-6: calibrate.** Start with the [30 practice questions](./en-practice-questions.md) in this repo, then take [full-length timed practice tests](https://preporato.com/certificates/claude-certified-architect-professional). With seven domains, a comfortable average can hide a failing domain, so read the per-domain breakdown ruthlessly and drill the weak two. Final week: Part III daily, the [cheat sheet](https://preporato.com/blog/claude-certified-architect-professional-cheat-sheet-2026) the night before.
 
 Expanded week-by-week version: [6-week CCAR-P study plan](https://preporato.com/blog/ccar-p-study-plan-6-week-preparation-2026).
 
@@ -877,7 +877,7 @@ Expanded week-by-week version: [6-week CCAR-P study plan](https://preporato.com/
 - Topic guides: [enterprise deployment (Bedrock/Vertex/Foundry)](https://preporato.com/blog/ccar-p-enterprise-deployment-bedrock-vertex-foundry-guide) · [governance, guardrails & HITL](https://preporato.com/blog/ccar-p-governance-guardrails-hitl-compliance-guide) · [cost & latency optimization](https://preporato.com/blog/ccar-p-cost-latency-optimization-prompt-caching-guide) · [evaluation strategy](https://preporato.com/blog/ccar-p-evaluation-strategy-eval-datasets-metrics-guide) · [CCAR-P vs Developer - Professional](https://preporato.com/blog/claude-developer-professional-vs-architect-professional-2026)
 
 **Practice:**
-- [30 practice questions with explanations](./practice-questions.md) in this repo (free)
+- [30 practice questions with explanations](./en-practice-questions.md) in this repo (free)
 - [The CCAR-P page on Preporato](https://preporato.com/certificates/claude-certified-architect-professional): free sample questions, then (paid) full-length timed practice tests, a 500-card flashcard deck, and auto-graded hands-on projects
 
 ---

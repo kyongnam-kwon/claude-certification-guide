@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the generated files from the question banks in practice/*.json.
 
-    <exam>/practice-questions.md   one page per exam, answers folded under each question
+    <exam>/en-practice-questions.md   one page per exam, answers folded under each question
     docs/index.html                the practice test: one HTML file that runs offline in any browser
 
 Run from anywhere, no dependencies:  python3 scripts/build.py
@@ -36,7 +36,7 @@ def github_slug(heading):
 
 def guide_domain_anchors(exam):
     """Anchors of the guide's Part II domain sections, in order."""
-    text = (ROOT / exam / "guide.md").read_text()
+    text = (ROOT / exam / "en-guide.md").read_text()
     return [github_slug(h) for h in re.findall(r"^## (Domain \d+:.*)$", text, re.M)]
 
 
@@ -177,11 +177,11 @@ def render_markdown(bank, questions):
         "",
         "## Where to go next",
         "",
-        f"- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [{code} study guide](./guide.md):",
+        f"- **Review by domain.** If your misses cluster, re-read those domains in Part II of the [{code} study guide](./en-guide.md):",
     ]
     for i, d in enumerate(bank["domains"]):
         anchor = anchors[i] if i < len(anchors) else ""
-        lines.append(f"  - [{d['name']}](./guide.md#{anchor})")
+        lines.append(f"  - [{d['name']}](./en-guide.md#{anchor})")
     lines += [
         f"- **Practice at full length.** The [{code} page on Preporato]({bank['cert_page']}) has free sample questions and full-length timed practice tests (paid) in the exam's format, with a score for every domain.",
         "",
@@ -226,7 +226,7 @@ def main():
     for exam in EXAMS:
         bank = load_bank(exam)
         questions = arrange(bank)
-        (ROOT / exam / "practice-questions.md").write_text(render_markdown(bank, questions))
+        (ROOT / exam / "en-practice-questions.md").write_text(render_markdown(bank, questions))
         banks.append((bank, questions))
         spread = {}
         for q in questions:

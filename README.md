@@ -32,11 +32,11 @@ If this repo helps you prepare, a star helps the next candidate find it.
 
 | Exam | Study guide | Practice questions | Download | Exam page with full practice tests |
 |------|-------------|--------------------|----------|------------------------------------|
-| [**CCAO-F**](./ccao-f/) Associate - Foundations | [Guide](./ccao-f/guide.md) | [30 questions](./ccao-f/practice-questions.md) | [PDF](./downloads/ccao-f-study-guide.pdf) · [EPUB](./downloads/ccao-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-associate-foundations) |
-| [**CCDV-F**](./ccdv-f/) Developer - Foundations | [Guide](./ccdv-f/guide.md) | [30 questions](./ccdv-f/practice-questions.md) | [PDF](./downloads/ccdv-f-study-guide.pdf) · [EPUB](./downloads/ccdv-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-foundations) |
-| [**CCDV-P**](./ccdv-p/) Developer - Professional | [Guide](./ccdv-p/guide.md) | [30 questions](./ccdv-p/practice-questions.md) | [PDF](./downloads/ccdv-p-study-guide.pdf) · [EPUB](./downloads/ccdv-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-professional) |
-| [**CCA-F**](./cca-f/) Architect - Foundations | [Guide](./cca-f/guide.md) | [30 questions](./cca-f/practice-questions.md) | [PDF](./downloads/cca-f-study-guide.pdf) · [EPUB](./downloads/cca-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect) |
-| [**CCAR-P**](./ccar-p/) Architect - Professional | [Guide](./ccar-p/guide.md) | [30 questions](./ccar-p/practice-questions.md) | [PDF](./downloads/ccar-p-study-guide.pdf) · [EPUB](./downloads/ccar-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect-professional) |
+| [**CCAO-F**](./ccao-f/en-README.md) Associate - Foundations | [Guide](./ccao-f/en-guide.md) | [30 questions](./ccao-f/en-practice-questions.md) | [PDF](./downloads/ccao-f-study-guide.pdf) · [EPUB](./downloads/ccao-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-associate-foundations) |
+| [**CCDV-F**](./ccdv-f/en-README.md) Developer - Foundations | [Guide](./ccdv-f/en-guide.md) | [30 questions](./ccdv-f/en-practice-questions.md) | [PDF](./downloads/ccdv-f-study-guide.pdf) · [EPUB](./downloads/ccdv-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-foundations) |
+| [**CCDV-P**](./ccdv-p/en-README.md) Developer - Professional | [Guide](./ccdv-p/en-guide.md) | [30 questions](./ccdv-p/en-practice-questions.md) | [PDF](./downloads/ccdv-p-study-guide.pdf) · [EPUB](./downloads/ccdv-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-developer-professional) |
+| [**CCA-F**](ccar-f/en-README.md) Architect - Foundations | [Guide](ccar-f/en-guide.md) | [30 questions](ccar-f/en-practice-questions.md) | [PDF](./downloads/cca-f-study-guide.pdf) · [EPUB](./downloads/cca-f-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect) |
+| [**CCAR-P**](./ccar-p/en-README.md) Architect - Professional | [Guide](./ccar-p/en-guide.md) | [30 questions](./ccar-p/en-practice-questions.md) | [PDF](./downloads/ccar-p-study-guide.pdf) · [EPUB](./downloads/ccar-p-study-guide.epub) | [preporato.com](https://preporato.com/certificates/claude-certified-architect-professional) |
 
 The last column links to each exam's page on Preporato, which maintains this repo: free sample questions, then full-length timed practice tests (paid) in the exam's format.
 
@@ -44,11 +44,11 @@ The last column links to each exam's page on Preporato, which maintains this rep
 
 | Code | Certification | Price | Questions | Audience | Level |
 |------|---------------|-------|-----------|----------|-------|
-| [CCAO-F](./ccao-f/) | Claude Certified Associate - Foundations | $99 | 70, 60 scored | Business professionals using Claude as a productivity tool | Foundations |
-| [CCDV-F](./ccdv-f/) | Claude Certified Developer - Foundations | $125 | 70, 60 scored | Engineers building applications on the Claude API and SDKs | Foundations |
-| [CCA-F](./cca-f/) | Claude Certified Architect - Foundations | $125 | 60 | Builders of production-grade Claude and agent systems | Foundations |
-| [CCDV-P](./ccdv-p/) | Claude Certified Developer - Professional | $175 | 70, 60 scored | Engineers who operate Claude systems in production at scale | Professional |
-| [CCAR-P](./ccar-p/) | Claude Certified Architect - Professional | $175 | 70, 60 scored | Solution architects owning the full Claude solution lifecycle | Professional |
+| [CCAO-F](./ccao-f/en-README.md) | Claude Certified Associate - Foundations | $99 | 70, 60 scored | Business professionals using Claude as a productivity tool | Foundations |
+| [CCDV-F](./ccdv-f/en-README.md) | Claude Certified Developer - Foundations | $125 | 70, 60 scored | Engineers building applications on the Claude API and SDKs | Foundations |
+| [CCA-F](ccar-f/en-README.md) | Claude Certified Architect - Foundations | $125 | 60 | Builders of production-grade Claude and agent systems | Foundations |
+| [CCDV-P](./ccdv-p/en-README.md) | Claude Certified Developer - Professional | $175 | 70, 60 scored | Engineers who operate Claude systems in production at scale | Professional |
+| [CCAR-P](./ccar-p/en-README.md) | Claude Certified Architect - Professional | $175 | 70, 60 scored | Solution architects owning the full Claude solution lifecycle | Professional |
 
 Every exam shares the same skeleton: **120 minutes** to answer (plan for about 135 minutes of seat time), delivery through **Pearson VUE** (test center or online proctored), scaled scoring from 100 to 1000 with a **720 passing bar**, offered in **English and Japanese**, and scenario-based questions. CCA-F is multiple choice only; on the other four exams each item states how many responses to select. Where an exam has 70 questions, 10 are unscored trial items you can't tell apart from the rest.
 
@@ -69,7 +69,7 @@ If your notes are older than December 2026, compare them with this table. Three 
 | CCAO-F | 60 questions, seven domains | 70 questions (60 scored), six domains; troubleshooting is now part of the others |
 | CCDV-F | 53 questions, Applications and Integration 33%, Claude Code and evaluation 3% each | 70 questions (60 scored), same eight domains: Applications and Integration 20%, Claude Code 8%, evaluation 10% |
 | CCAR-P | 63 questions, stakeholder communication 14%, integration 19% | 70 questions (60 scored), same seven domains: stakeholder communication 7%, integration 21% |
-| CCA-F | Version 1.1, some items with more than one answer | Version 1.2: same length, domains and weights; multiple choice only; new material on [enforced configuration](./cca-f/guide.md#54-permission-rules-and-hooks-enforced-configuration), [limits and prompt flags for pipeline runs](./cca-f/guide.md#58-cicd-and-headless-mode), and [sliding windows and tool definitions](./cca-f/guide.md#72-keeping-context-lean) |
+| CCA-F | Version 1.1, some items with more than one answer | Version 1.2: same length, domains and weights; multiple choice only; new material on [enforced configuration](ccar-f/en-guide.md#54-permission-rules-and-hooks-enforced-configuration), [limits and prompt flags for pipeline runs](ccar-f/en-guide.md#58-cicd-and-headless-mode), and [sliding windows and tool definitions](ccar-f/en-guide.md#72-keeping-context-lean) |
 
 CCDV-P still uses version 1.0 of its guide, from November 2026. Anthropic's public courses have moved from anthropic.skilljar.com to [Claude Academy](https://academy.claude.com/courses), and the course links in this repo point there.
 
@@ -91,11 +91,11 @@ flowchart TD
 
 | If you are... | Take | Why | Start here |
 |---|---|---|---|
-| A business professional using Claude: marketing, ops, PM, comms, analysis | [CCAO-F](./ccao-f/) | The one exam with no code; covers the product you actually use | [Study guide](./ccao-f/guide.md) |
-| An engineer building applications on the Claude API, SDKs, or Claude Code | [CCDV-F](./ccdv-f/) | Certifies platform depth: API mechanics, agents, tools, evaluation | [Study guide](./ccdv-f/guide.md) |
-| A senior or platform engineer who keeps Claude systems healthy in production | [CCDV-P](./ccdv-p/) | Operations at scale: reliability, observability, incidents, eval gates, guardrails, coding-agent fleets | [Study guide](./ccdv-p/guide.md) |
-| A builder of production Claude systems: agent architectures, MCP servers | [CCA-F](./cca-f/) | Implementation-level architecture, scenario-based format | [Study guide](./cca-f/guide.md) |
-| The architect accountable for the whole solution lifecycle, 3+ years experience | [CCAR-P](./ccar-p/) | Adds discovery, governance, evaluation, and stakeholder ownership | [Study guide](./ccar-p/guide.md) |
+| A business professional using Claude: marketing, ops, PM, comms, analysis | [CCAO-F](./ccao-f/en-README.md) | The one exam with no code; covers the product you actually use | [Study guide](./ccao-f/en-guide.md) |
+| An engineer building applications on the Claude API, SDKs, or Claude Code | [CCDV-F](./ccdv-f/en-README.md) | Certifies platform depth: API mechanics, agents, tools, evaluation | [Study guide](./ccdv-f/en-guide.md) |
+| A senior or platform engineer who keeps Claude systems healthy in production | [CCDV-P](./ccdv-p/en-README.md) | Operations at scale: reliability, observability, incidents, eval gates, guardrails, coding-agent fleets | [Study guide](./ccdv-p/en-guide.md) |
+| A builder of production Claude systems: agent architectures, MCP servers | [CCA-F](ccar-f/en-README.md) | Implementation-level architecture, scenario-based format | [Study guide](ccar-f/en-guide.md) |
+| The architect accountable for the whole solution lifecycle, 3+ years experience | [CCAR-P](./ccar-p/en-README.md) | Adds discovery, governance, evaluation, and stakeholder ownership | [Study guide](./ccar-p/en-guide.md) |
 
 **Stacking:** combinations make sense when they certify different parts of one job. CCDV-F + CCDV-P and CCA-F + CCAR-P are the two Foundations-to-Professional paths, and CCDV-F + CCA-F suits engineers who both build applications and design systems, with enough blueprint overlap (MCP, prompting, Claude Code) that the second exam costs meaningfully less study time. CCDV-P's guide treats CCDV-F's scope as assumed knowledge.
 
@@ -134,11 +134,11 @@ Every exam directory holds a summary README, a **complete study guide** (chapter
 
 | Exam | Guide | Code examples | Worked questions | Practice questions | Length |
 |------|-------|---------------|------------------|--------------------|--------|
-| [CCAO-F](./ccao-f/guide.md) | 6 chapters | None (non-technical exam; worked text scenarios instead) | 12 | [30](./ccao-f/practice-questions.md) | ~8,100 words |
-| [CCDV-F](./ccdv-f/guide.md) | 8 chapters | 12 | 15 | [30](./ccdv-f/practice-questions.md) | ~11,100 words |
-| [CCDV-P](./ccdv-p/guide.md) | 8 chapters | None (operations exam; tables and evidence-based scenarios) | 12 | [30](./ccdv-p/practice-questions.md) | ~9,600 words |
-| [CCA-F](./cca-f/guide.md) | 8 chapters | 18 | 12 | [30](./cca-f/practice-questions.md) | ~12,800 words |
-| [CCAR-P](./ccar-p/guide.md) | 8 chapters | 7 | 15 | [30](./ccar-p/practice-questions.md) | ~11,000 words |
+| [CCAO-F](./ccao-f/en-guide.md) | 6 chapters | None (non-technical exam; worked text scenarios instead) | 12 | [30](./ccao-f/en-practice-questions.md) | ~8,100 words |
+| [CCDV-F](./ccdv-f/en-guide.md) | 8 chapters | 12 | 15 | [30](./ccdv-f/en-practice-questions.md) | ~11,100 words |
+| [CCDV-P](./ccdv-p/en-guide.md) | 8 chapters | None (operations exam; tables and evidence-based scenarios) | 12 | [30](./ccdv-p/en-practice-questions.md) | ~9,600 words |
+| [CCA-F](ccar-f/en-guide.md) | 8 chapters | 18 | 12 | [30](ccar-f/en-practice-questions.md) | ~12,800 words |
+| [CCAR-P](./ccar-p/en-guide.md) | 8 chapters | 7 | 15 | [30](./ccar-p/en-practice-questions.md) | ~11,000 words |
 
 The rest of the repo:
 

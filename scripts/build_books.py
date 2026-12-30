@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the PDF and EPUB edition of each study guide into downloads/.
 
-Each book is the exam's guide.md followed by its 30 practice questions and an answer
+Each book is the exam's en-guide.md followed by its 30 practice questions and an answer
 key, built from the same banks as the practice pages.
 
 Needs pandoc 3 and Chrome or Chromium:
@@ -37,10 +37,10 @@ def absolute_links(text, exam):
         label, target = m.group(1), m.group(2)
         if target.startswith(("http://", "https://", "mailto:", "#")):
             return m.group(0)
-        if target.startswith("./practice-questions.md"):
+        if target.startswith("./en-practice-questions.md"):
             return f"[{label}](#practice-questions)"
-        if target.startswith("./guide.md#"):
-            return f"[{label}]({target[len('./guide.md'):]})"
+        if target.startswith("./en-guide.md#"):
+            return f"[{label}]({target[len('./en-guide.md'):]})"
         path = os.path.normpath(os.path.join(exam, target.split("#")[0]))
         anchor = "#" + target.split("#", 1)[1] if "#" in target else ""
         kind = "tree" if target.endswith("/") or "." not in os.path.basename(path) else "blob"
@@ -158,7 +158,7 @@ def main():
         for exam in build.EXAMS:
             bank = build.load_bank(exam)
             questions = build.arrange(bank)
-            guide = absolute_links((ROOT / exam / "guide.md").read_text(), exam)
+            guide = absolute_links((ROOT / exam / "en-guide.md").read_text(), exam)
             body = guide.rstrip() + "\n\n" + appendix(bank, questions)
             pdf = build_pdf(exam, bank, body, tmp)
             epub = build_epub(exam, bank, body, tmp)
